@@ -1,0 +1,71 @@
+name: Publish to Oray
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: oray-production
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main' && github.repository == 'prettyKuromi/vessel-encounter'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Build and test
+        run: |
+          npm install --global pnpm@10.32.1
+          pnpm install --frozen-lockfile
+          pnpm build
+          pnpm test
+          test -s dist/index.html
+          (cd dist && zip -qr "$RUNNER_TEMP/site.zip" .)
+      - name: Check deployment configuration
+        id: config
+        env:
+          HAS_KEY: ${{ secrets.HSK_FILE_HOSTING_KEY != '' }}
+        run: |
+          echo "ready=$HAS_KEY" >> "$GITHUB_OUTPUT"
+          if [ "$HAS_KEY" != true ]; then
+            echo "::warning::Build passed. Publishing skipped until HSK_FILE_HOSTING_KEY is configured."
+            echo "仅构建，尚未发布。设置 HSK_FILE_HOSTING_KEY 后重新运行。" >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Install Oray CLI
+        if: steps.config.outputs.ready == 'true'
+        run: |
+          npm install --prefix "$RUNNER_TEMP/oray" --ignore-scripts --no-audit --no-fund @aweray/hsk-cli@0.11.25
+          "$RUNNER_TEMP/oray/node_modules/.bin/hsk-cli" download
+      - name: Update existing site
+        if: steps.config.outputs.ready == 'true'
+        env:
+          ORAY_KEY: ${{ secrets.HSK_FILE_HOSTING_KEY }}
+          GODEBUG: http2client=0
+        run: |
+          set -eo pipefail
+          printf '%s' "$ORAY_KEY" | env -u ORAY_KEY "$RUNNER_TEMP/oray/node_modules/.bin/hsk-cli" file-hosting update "$RUNNER_TEMP/site.zip" \
+            --resource-id 1798531734514583548 --entry-file index.html --api-key-stdin --yes --format json > "$RUNNER_TEMP/result.json"
+          node -e 'if (!require(process.argv[1]).success) process.exit(1)' "$RUNNER_TEMP/result.json"
+      - name: Verify public entry point
+        if: steps.config.outputs.ready == 'true'
+        run: |
+          for n in {1..6}; do
+            if curl --http1.1 -fsSL --max-time 20 "https://gicp.fun/s/5nu4bc/?build=$GITHUB_SHA" | cmp -s dist/index.html -; then
+              echo "已发布到 [vessel-encounter](https://gicp.fun/s/5nu4bc/)" >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            sleep 10
+          done
+          echo "::error::The public page did not match this build."
+          exit 1
