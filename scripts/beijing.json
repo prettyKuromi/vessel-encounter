@@ -1,0 +1,7485 @@
+[
+  {
+    "width": 311,
+    "height": 400,
+    "rows": [
+      [
+        68,
+        124,
+        191
+      ],
+      [
+        80,
+        131,
+        184
+      ],
+      [
+        93,
+        139,
+        176
+      ],
+      [
+        113,
+        141,
+        174
+      ],
+      [
+        125,
+        140,
+        175
+      ],
+      [
+        147,
+        128,
+        187
+      ],
+      [
+        160,
+        117,
+        196
+      ],
+      [
+        187,
+        108,
+        206
+      ],
+      [
+        207,
+        107,
+        207
+      ],
+      [
+        240,
+        108,
+        207
+      ],
+      [
+        280,
+        112,
+        203
+      ],
+      [
+        320,
+        119,
+        196
+      ],
+      [
+        369,
+        131,
+        186
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-226748",
+      "title": "淡黄釉瓶",
+      "titleZh": "淡黄釉瓶",
+      "period": "清雍正",
+      "periodZh": "清雍正",
+      "dateLabel": "清雍正",
+      "culture": "China",
+      "medium": "景德镇窑淡黄釉瓷",
+      "mediumZh": "景德镇窑淡黄釉瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "故00151837",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/226748.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/178.jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：吕成龙",
+      "shape": "长颈",
+      "jingdezhen": true
+    }
+  },
+  {
+    "width": 307,
+    "height": 400,
+    "rows": [
+      [
+        109,
+        135,
+        164
+      ],
+      [
+        119,
+        129,
+        172
+      ],
+      [
+        129,
+        136,
+        167
+      ],
+      [
+        137,
+        135,
+        166
+      ],
+      [
+        144,
+        116,
+        186
+      ],
+      [
+        160,
+        99,
+        202
+      ],
+      [
+        183,
+        93,
+        208
+      ],
+      [
+        200,
+        93,
+        208
+      ],
+      [
+        227,
+        99,
+        204
+      ],
+      [
+        267,
+        111,
+        190
+      ],
+      [
+        296,
+        120,
+        182
+      ],
+      [
+        309,
+        121,
+        180
+      ],
+      [
+        333,
+        115,
+        188
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-226743",
+      "title": "淡粉釉瓶",
+      "titleZh": "淡粉釉瓶",
+      "period": "清雍正",
+      "periodZh": "清雍正",
+      "dateLabel": "清雍正",
+      "culture": "China",
+      "medium": "景德镇窑淡粉釉瓷",
+      "mediumZh": "景德镇窑淡粉釉瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "新00046116",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/226743.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/176.jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：杨静荣",
+      "shape": "高肩",
+      "jingdezhen": true
+    }
+  },
+  {
+    "width": 844,
+    "height": 1024,
+    "rows": [
+      [
+        232,
+        362,
+        454
+      ],
+      [
+        290,
+        352,
+        461
+      ],
+      [
+        341,
+        342,
+        478
+      ],
+      [
+        420,
+        311,
+        516
+      ],
+      [
+        498,
+        290,
+        536
+      ],
+      [
+        529,
+        301,
+        523
+      ],
+      [
+        573,
+        328,
+        506
+      ],
+      [
+        594,
+        256,
+        574
+      ],
+      [
+        625,
+        208,
+        615
+      ],
+      [
+        649,
+        202,
+        632
+      ],
+      [
+        734,
+        208,
+        622
+      ],
+      [
+        836,
+        219,
+        608
+      ],
+      [
+        881,
+        236,
+        601
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-227670",
+      "title": "哥釉葫芦瓶",
+      "titleZh": "哥釉葫芦瓶",
+      "period": "明",
+      "periodZh": "明",
+      "dateLabel": "明",
+      "culture": "China",
+      "medium": "景德镇窑哥釉瓷",
+      "mediumZh": "景德镇窑哥釉瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "故00145205",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/227670.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/53206[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站",
+      "shape": "葫芦",
+      "jingdezhen": true
+    }
+  },
+  {
+    "width": 804,
+    "height": 1024,
+    "rows": [
+      [
+        239,
+        365,
+        477
+      ],
+      [
+        280,
+        365,
+        480
+      ],
+      [
+        307,
+        303,
+        545
+      ],
+      [
+        341,
+        259,
+        589
+      ],
+      [
+        375,
+        238,
+        606
+      ],
+      [
+        433,
+        232,
+        617
+      ],
+      [
+        495,
+        235,
+        617
+      ],
+      [
+        580,
+        256,
+        596
+      ],
+      [
+        683,
+        290,
+        566
+      ],
+      [
+        768,
+        310,
+        548
+      ],
+      [
+        853,
+        317,
+        542
+      ],
+      [
+        881,
+        310,
+        548
+      ],
+      [
+        918,
+        317,
+        542
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-226972",
+      "title": "霁蓝釉梅瓶",
+      "titleZh": "霁蓝釉梅瓶",
+      "period": "明嘉靖",
+      "periodZh": "明嘉靖",
+      "dateLabel": "明嘉靖",
+      "culture": "China",
+      "medium": "景德镇窑霁蓝釉瓷",
+      "mediumZh": "景德镇窑霁蓝釉瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "故00145328",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/226972.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/13562[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：陈润民",
+      "shape": "高肩",
+      "jingdezhen": true
+    }
+  },
+  {
+    "width": 794,
+    "height": 1024,
+    "rows": [
+      [
+        249,
+        334,
+        429
+      ],
+      [
+        300,
+        341,
+        436
+      ],
+      [
+        328,
+        286,
+        501
+      ],
+      [
+        362,
+        239,
+        542
+      ],
+      [
+        410,
+        218,
+        562
+      ],
+      [
+        474,
+        211,
+        569
+      ],
+      [
+        546,
+        225,
+        559
+      ],
+      [
+        645,
+        252,
+        535
+      ],
+      [
+        717,
+        276,
+        518
+      ],
+      [
+        785,
+        286,
+        511
+      ],
+      [
+        887,
+        290,
+        511
+      ],
+      [
+        915,
+        293,
+        504
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-227890",
+      "title": "霁红釉梅瓶",
+      "titleZh": "霁红釉梅瓶",
+      "period": "清康熙",
+      "periodZh": "清康熙",
+      "dateLabel": "清康熙",
+      "culture": "China",
+      "medium": "景德镇窑霁红釉瓷",
+      "mediumZh": "景德镇窑霁红釉瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "新00088360",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/227890.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/57108[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：吕成龙",
+      "shape": "高肩",
+      "jingdezhen": true
+    }
+  },
+  {
+    "width": 878,
+    "height": 1024,
+    "rows": [
+      [
+        266,
+        304,
+        557
+      ],
+      [
+        307,
+        311,
+        547
+      ],
+      [
+        358,
+        307,
+        550
+      ],
+      [
+        410,
+        284,
+        567
+      ],
+      [
+        478,
+        249,
+        601
+      ],
+      [
+        546,
+        232,
+        618
+      ],
+      [
+        614,
+        229,
+        625
+      ],
+      [
+        683,
+        232,
+        618
+      ],
+      [
+        751,
+        243,
+        608
+      ],
+      [
+        819,
+        260,
+        591
+      ],
+      [
+        867,
+        277,
+        574
+      ],
+      [
+        901,
+        290,
+        560
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-227368",
+      "title": "苹果青釉瓶",
+      "titleZh": "苹果青釉瓶",
+      "period": "清康熙",
+      "periodZh": "清康熙",
+      "dateLabel": "清康熙",
+      "culture": "China",
+      "medium": "景德镇窑苹果青釉瓷",
+      "mediumZh": "景德镇窑苹果青釉瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "故00148217",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/227368.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/24099[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：高晓然",
+      "shape": "鼓腹",
+      "jingdezhen": true
+    }
+  },
+  {
+    "width": 313,
+    "height": 400,
+    "rows": [
+      [
+        95,
+        136,
+        182
+      ],
+      [
+        101,
+        139,
+        180
+      ],
+      [
+        119,
+        137,
+        182
+      ],
+      [
+        128,
+        116,
+        205
+      ],
+      [
+        139,
+        105,
+        213
+      ],
+      [
+        164,
+        100,
+        220
+      ],
+      [
+        200,
+        100,
+        220
+      ],
+      [
+        235,
+        104,
+        216
+      ],
+      [
+        263,
+        108,
+        212
+      ],
+      [
+        293,
+        120,
+        208
+      ],
+      [
+        333,
+        120,
+        200
+      ],
+      [
+        360,
+        125,
+        194
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-226847",
+      "title": "青花龙纹瓶",
+      "titleZh": "青花龙纹瓶",
+      "period": "清康熙",
+      "periodZh": "清康熙",
+      "dateLabel": "清康熙",
+      "culture": "China",
+      "medium": "景德镇窑青花瓷",
+      "mediumZh": "景德镇窑青花瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "故00148307",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/226847.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/3661.jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：陈润民",
+      "shape": "高肩",
+      "jingdezhen": true
+    }
+  },
+  {
+    "width": 790,
+    "height": 1024,
+    "rows": [
+      [
+        177,
+        308,
+        475
+      ],
+      [
+        273,
+        315,
+        465
+      ],
+      [
+        382,
+        315,
+        462
+      ],
+      [
+        444,
+        308,
+        469
+      ],
+      [
+        495,
+        274,
+        489
+      ],
+      [
+        522,
+        222,
+        571
+      ],
+      [
+        567,
+        161,
+        605
+      ],
+      [
+        621,
+        127,
+        640
+      ],
+      [
+        686,
+        116,
+        643
+      ],
+      [
+        751,
+        127,
+        646
+      ],
+      [
+        809,
+        161,
+        619
+      ],
+      [
+        857,
+        209,
+        581
+      ],
+      [
+        887,
+        243,
+        530
+      ],
+      [
+        915,
+        263,
+        513
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-227048",
+      "title": "粉彩九桃瓶",
+      "titleZh": "粉彩九桃瓶",
+      "period": "清乾隆",
+      "periodZh": "清乾隆",
+      "dateLabel": "清乾隆",
+      "culture": "China",
+      "medium": "景德镇窑粉彩瓷",
+      "mediumZh": "景德镇窑粉彩瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "故00154787",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/227048.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/15108[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站",
+      "shape": "圆腹",
+      "jingdezhen": true
+    }
+  },
+  {
+    "width": 826,
+    "height": 1024,
+    "rows": [
+      [
+        239,
+        338,
+        512
+      ],
+      [
+        270,
+        355,
+        492
+      ],
+      [
+        307,
+        365,
+        478
+      ],
+      [
+        348,
+        365,
+        481
+      ],
+      [
+        379,
+        352,
+        495
+      ],
+      [
+        410,
+        317,
+        539
+      ],
+      [
+        433,
+        294,
+        563
+      ],
+      [
+        478,
+        259,
+        590
+      ],
+      [
+        546,
+        249,
+        597
+      ],
+      [
+        631,
+        253,
+        594
+      ],
+      [
+        700,
+        270,
+        584
+      ],
+      [
+        765,
+        280,
+        550
+      ],
+      [
+        826,
+        321,
+        529
+      ],
+      [
+        857,
+        321,
+        519
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-227046",
+      "title": "粉彩婴戏瓶",
+      "titleZh": "粉彩婴戏瓶",
+      "period": "清乾隆",
+      "periodZh": "清乾隆",
+      "dateLabel": "清乾隆",
+      "culture": "China",
+      "medium": "景德镇窑粉彩瓷",
+      "mediumZh": "景德镇窑粉彩瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "故00154598",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/227046.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/15102[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：徐巍",
+      "shape": "鼓腹",
+      "jingdezhen": true
+    }
+  },
+  {
+    "width": 795,
+    "height": 1024,
+    "rows": [
+      [
+        242,
+        317,
+        481
+      ],
+      [
+        270,
+        341,
+        450
+      ],
+      [
+        307,
+        351,
+        444
+      ],
+      [
+        352,
+        345,
+        450
+      ],
+      [
+        423,
+        328,
+        474
+      ],
+      [
+        512,
+        276,
+        525
+      ],
+      [
+        580,
+        246,
+        560
+      ],
+      [
+        655,
+        201,
+        601
+      ],
+      [
+        717,
+        205,
+        594
+      ],
+      [
+        771,
+        205,
+        601
+      ],
+      [
+        823,
+        239,
+        566
+      ],
+      [
+        857,
+        259,
+        532
+      ],
+      [
+        884,
+        263,
+        525
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-226976",
+      "title": "青花玉壶春瓶",
+      "titleZh": "青花玉壶春瓶",
+      "period": "明永乐",
+      "periodZh": "明永乐",
+      "dateLabel": "明永乐",
+      "culture": "China",
+      "medium": "景德镇窑青花瓷",
+      "mediumZh": "景德镇窑青花瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "故00145313",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/226976.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/14045[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：纪炜",
+      "shape": "梨形",
+      "jingdezhen": true
+    }
+  },
+  {
+    "width": 805,
+    "height": 1024,
+    "rows": [
+      [
+        276,
+        331,
+        464
+      ],
+      [
+        304,
+        338,
+        457
+      ],
+      [
+        416,
+        338,
+        457
+      ],
+      [
+        546,
+        331,
+        467
+      ],
+      [
+        594,
+        321,
+        474
+      ],
+      [
+        642,
+        252,
+        532
+      ],
+      [
+        710,
+        205,
+        597
+      ],
+      [
+        765,
+        188,
+        607
+      ],
+      [
+        802,
+        201,
+        611
+      ],
+      [
+        850,
+        246,
+        542
+      ],
+      [
+        881,
+        297,
+        512
+      ],
+      [
+        911,
+        283,
+        518
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-227877",
+      "title": "斗彩蔓草纹瓶",
+      "titleZh": "斗彩蔓草纹瓶",
+      "period": "明成化",
+      "periodZh": "明成化",
+      "dateLabel": "明成化",
+      "culture": "China",
+      "medium": "景德镇窑斗彩瓷",
+      "mediumZh": "景德镇窑斗彩瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "故00145677",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/227877.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/57314[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：吕成龙",
+      "shape": "扁腹",
+      "jingdezhen": true
+    }
+  },
+  {
+    "width": 782,
+    "height": 1024,
+    "rows": [
+      [
+        140,
+        270,
+        485
+      ],
+      [
+        184,
+        260,
+        502
+      ],
+      [
+        246,
+        208,
+        557
+      ],
+      [
+        307,
+        171,
+        594
+      ],
+      [
+        375,
+        154,
+        608
+      ],
+      [
+        437,
+        164,
+        604
+      ],
+      [
+        532,
+        188,
+        577
+      ],
+      [
+        614,
+        222,
+        550
+      ],
+      [
+        710,
+        249,
+        522
+      ],
+      [
+        785,
+        249,
+        522
+      ],
+      [
+        853,
+        229,
+        543
+      ],
+      [
+        894,
+        219,
+        540
+      ],
+      [
+        922,
+        225,
+        540
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-227714",
+      "title": "素三彩团龙瓶",
+      "titleZh": "素三彩团龙瓶",
+      "period": "明万历",
+      "periodZh": "明万历",
+      "dateLabel": "明万历",
+      "culture": "China",
+      "medium": "景德镇窑素三彩瓷",
+      "mediumZh": "景德镇窑素三彩瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "资陶瓷00000089",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/227714.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/53504[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：高晓然",
+      "shape": "束腰",
+      "jingdezhen": true
+    }
+  },
+  {
+    "width": 791,
+    "height": 1024,
+    "rows": [
+      [
+        167,
+        286,
+        484
+      ],
+      [
+        188,
+        310,
+        457
+      ],
+      [
+        307,
+        317,
+        460
+      ],
+      [
+        341,
+        307,
+        477
+      ],
+      [
+        365,
+        259,
+        525
+      ],
+      [
+        393,
+        232,
+        546
+      ],
+      [
+        427,
+        222,
+        552
+      ],
+      [
+        597,
+        232,
+        556
+      ],
+      [
+        717,
+        235,
+        552
+      ],
+      [
+        819,
+        252,
+        542
+      ],
+      [
+        870,
+        266,
+        525
+      ],
+      [
+        918,
+        276,
+        508
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-227741",
+      "title": "青花山水纹瓶",
+      "titleZh": "青花山水纹瓶",
+      "period": "清康熙",
+      "periodZh": "清康熙",
+      "dateLabel": "清康熙",
+      "culture": "China",
+      "medium": "景德镇窑青花瓷",
+      "mediumZh": "景德镇窑青花瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "资陶瓷00000101",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/227741.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/53442[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：高晓然",
+      "shape": "高肩",
+      "jingdezhen": true
+    }
+  },
+  {
+    "width": 817,
+    "height": 1024,
+    "rows": [
+      [
+        147,
+        308,
+        516
+      ],
+      [
+        171,
+        311,
+        516
+      ],
+      [
+        181,
+        335,
+        492
+      ],
+      [
+        307,
+        335,
+        492
+      ],
+      [
+        345,
+        328,
+        496
+      ],
+      [
+        375,
+        294,
+        550
+      ],
+      [
+        406,
+        256,
+        571
+      ],
+      [
+        478,
+        256,
+        571
+      ],
+      [
+        614,
+        250,
+        571
+      ],
+      [
+        717,
+        253,
+        564
+      ],
+      [
+        836,
+        277,
+        550
+      ],
+      [
+        922,
+        301,
+        523
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-227295",
+      "title": "五彩人物图瓶",
+      "titleZh": "五彩人物图瓶",
+      "period": "清康熙",
+      "periodZh": "清康熙",
+      "dateLabel": "清康熙",
+      "culture": "China",
+      "medium": "景德镇窑五彩瓷",
+      "mediumZh": "景德镇窑五彩瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "新00054523",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/227295.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/24052[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：蔡毅",
+      "shape": "高肩",
+      "jingdezhen": true
+    }
+  },
+  {
+    "width": 304,
+    "height": 400,
+    "rows": [
+      [
+        69,
+        112,
+        187
+      ],
+      [
+        76,
+        120,
+        184
+      ],
+      [
+        80,
+        119,
+        177
+      ],
+      [
+        121,
+        120,
+        177
+      ],
+      [
+        133,
+        116,
+        181
+      ],
+      [
+        145,
+        97,
+        203
+      ],
+      [
+        160,
+        95,
+        208
+      ],
+      [
+        213,
+        91,
+        208
+      ],
+      [
+        267,
+        93,
+        207
+      ],
+      [
+        307,
+        97,
+        203
+      ],
+      [
+        333,
+        103,
+        197
+      ],
+      [
+        357,
+        113,
+        187
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-226860",
+      "title": "五彩耕织图瓶",
+      "titleZh": "五彩耕织图瓶",
+      "period": "清康熙",
+      "periodZh": "清康熙",
+      "dateLabel": "清康熙",
+      "culture": "China",
+      "medium": "景德镇窑五彩瓷",
+      "mediumZh": "景德镇窑五彩瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "新00046103",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/226860.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/2392.jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：冯小琦",
+      "shape": "高肩",
+      "jingdezhen": true
+    }
+  },
+  {
+    "width": 787,
+    "height": 1024,
+    "rows": [
+      [
+        253,
+        303,
+        480
+      ],
+      [
+        280,
+        320,
+        460
+      ],
+      [
+        328,
+        334,
+        457
+      ],
+      [
+        389,
+        330,
+        460
+      ],
+      [
+        413,
+        313,
+        474
+      ],
+      [
+        444,
+        276,
+        521
+      ],
+      [
+        492,
+        252,
+        542
+      ],
+      [
+        546,
+        242,
+        545
+      ],
+      [
+        649,
+        249,
+        538
+      ],
+      [
+        727,
+        259,
+        525
+      ],
+      [
+        819,
+        290,
+        514
+      ],
+      [
+        918,
+        293,
+        491
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-226709",
+      "title": "五彩蝴蝶纹瓶",
+      "titleZh": "五彩蝴蝶纹瓶",
+      "period": "清康熙",
+      "periodZh": "清康熙",
+      "dateLabel": "清康熙",
+      "culture": "China",
+      "medium": "景德镇窑五彩瓷",
+      "mediumZh": "景德镇窑五彩瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "故00148319",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/226709.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/148[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：吕成龙",
+      "shape": "高肩",
+      "jingdezhen": true
+    }
+  },
+  {
+    "width": 762,
+    "height": 1024,
+    "rows": [
+      [
+        222,
+        345,
+        434
+      ],
+      [
+        341,
+        345,
+        437
+      ],
+      [
+        427,
+        342,
+        441
+      ],
+      [
+        498,
+        328,
+        454
+      ],
+      [
+        563,
+        301,
+        478
+      ],
+      [
+        649,
+        243,
+        533
+      ],
+      [
+        696,
+        222,
+        554
+      ],
+      [
+        751,
+        208,
+        574
+      ],
+      [
+        809,
+        215,
+        571
+      ],
+      [
+        853,
+        236,
+        554
+      ],
+      [
+        887,
+        263,
+        516
+      ],
+      [
+        908,
+        284,
+        499
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-227318",
+      "title": "霁红釉胆式瓶",
+      "titleZh": "霁红釉胆式瓶",
+      "period": "清雍正",
+      "periodZh": "清雍正",
+      "dateLabel": "清雍正",
+      "culture": "China",
+      "medium": "景德镇窑霁红釉瓷",
+      "mediumZh": "景德镇窑霁红釉瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "故00151940",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/227318.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/24117[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：高晓然",
+      "shape": "长颈",
+      "jingdezhen": true
+    }
+  },
+  {
+    "width": 318,
+    "height": 400,
+    "rows": [
+      [
+        107,
+        126,
+        192
+      ],
+      [
+        117,
+        136,
+        182
+      ],
+      [
+        147,
+        136,
+        179
+      ],
+      [
+        173,
+        135,
+        180
+      ],
+      [
+        207,
+        128,
+        186
+      ],
+      [
+        232,
+        111,
+        199
+      ],
+      [
+        248,
+        77,
+        230
+      ],
+      [
+        264,
+        55,
+        255
+      ],
+      [
+        283,
+        48,
+        265
+      ],
+      [
+        300,
+        52,
+        262
+      ],
+      [
+        316,
+        65,
+        249
+      ],
+      [
+        333,
+        100,
+        210
+      ],
+      [
+        345,
+        102,
+        214
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-226750",
+      "title": "窑变釉弦纹瓶",
+      "titleZh": "窑变釉弦纹瓶",
+      "period": "清雍正",
+      "periodZh": "清雍正",
+      "dateLabel": "清雍正",
+      "culture": "China",
+      "medium": "景德镇窑窑变釉瓷",
+      "mediumZh": "景德镇窑窑变釉瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "故00151977",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/226750.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/180.jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：赵宏",
+      "shape": "扁腹",
+      "jingdezhen": true
+    }
+  },
+  {
+    "width": 1024,
+    "height": 768,
+    "rows": [
+      [
+        108,
+        456,
+        604
+      ],
+      [
+        131,
+        474,
+        589
+      ],
+      [
+        172,
+        492,
+        576
+      ],
+      [
+        256,
+        481,
+        571
+      ],
+      [
+        312,
+        479,
+        584
+      ],
+      [
+        358,
+        458,
+        596
+      ],
+      [
+        404,
+        410,
+        655
+      ],
+      [
+        440,
+        384,
+        684
+      ],
+      [
+        486,
+        381,
+        691
+      ],
+      [
+        550,
+        381,
+        686
+      ],
+      [
+        594,
+        399,
+        676
+      ],
+      [
+        637,
+        422,
+        655
+      ],
+      [
+        666,
+        451,
+        625
+      ],
+      [
+        686,
+        443,
+        622
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-227312",
+      "title": "斗彩瓜蝶纹瓶",
+      "titleZh": "斗彩瓜蝶纹瓶",
+      "period": "清嘉庆",
+      "periodZh": "清嘉庆",
+      "dateLabel": "清嘉庆",
+      "culture": "China",
+      "medium": "景德镇窑斗彩瓷",
+      "mediumZh": "景德镇窑斗彩瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "故00155610",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/227312.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/24034[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：赵小春",
+      "shape": "圆腹",
+      "jingdezhen": true
+    }
+  },
+  {
+    "width": 319,
+    "height": 400,
+    "rows": [
+      [
+        69,
+        140,
+        192
+      ],
+      [
+        80,
+        144,
+        186
+      ],
+      [
+        127,
+        145,
+        186
+      ],
+      [
+        167,
+        140,
+        188
+      ],
+      [
+        193,
+        135,
+        194
+      ],
+      [
+        213,
+        103,
+        226
+      ],
+      [
+        232,
+        88,
+        236
+      ],
+      [
+        253,
+        83,
+        242
+      ],
+      [
+        280,
+        83,
+        243
+      ],
+      [
+        300,
+        91,
+        238
+      ],
+      [
+        324,
+        107,
+        223
+      ],
+      [
+        337,
+        119,
+        204
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-226864",
+      "title": "青花缠枝莲纹瓶",
+      "titleZh": "青花缠枝莲纹瓶",
+      "period": "明宣德",
+      "periodZh": "明宣德",
+      "dateLabel": "明宣德",
+      "culture": "China",
+      "medium": "景德镇窑青花瓷",
+      "mediumZh": "景德镇窑青花瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "新00052487",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/226864.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/2342.jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：赵宏",
+      "shape": "扁腹",
+      "jingdezhen": true
+    }
+  },
+  {
+    "width": 779,
+    "height": 1024,
+    "rows": [
+      [
+        184,
+        328,
+        434
+      ],
+      [
+        212,
+        345,
+        420
+      ],
+      [
+        239,
+        345,
+        420
+      ],
+      [
+        266,
+        273,
+        499
+      ],
+      [
+        314,
+        229,
+        536
+      ],
+      [
+        375,
+        215,
+        557
+      ],
+      [
+        461,
+        226,
+        547
+      ],
+      [
+        573,
+        260,
+        512
+      ],
+      [
+        669,
+        290,
+        485
+      ],
+      [
+        751,
+        301,
+        485
+      ],
+      [
+        802,
+        297,
+        482
+      ],
+      [
+        870,
+        280,
+        506
+      ],
+      [
+        911,
+        280,
+        509
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-226936",
+      "title": "青花花鸟纹梅瓶",
+      "titleZh": "青花花鸟纹梅瓶",
+      "period": "明嘉靖",
+      "periodZh": "明嘉靖",
+      "dateLabel": "明嘉靖",
+      "culture": "China",
+      "medium": "景德镇窑青花瓷",
+      "mediumZh": "景德镇窑青花瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "故00145714",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/226936.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/8732[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：冯小琦",
+      "shape": "高肩",
+      "jingdezhen": true
+    }
+  },
+  {
+    "width": 874,
+    "height": 1024,
+    "rows": [
+      [
+        147,
+        352,
+        488
+      ],
+      [
+        181,
+        372,
+        468
+      ],
+      [
+        239,
+        379,
+        461
+      ],
+      [
+        321,
+        379,
+        464
+      ],
+      [
+        352,
+        369,
+        471
+      ],
+      [
+        379,
+        297,
+        546
+      ],
+      [
+        413,
+        270,
+        570
+      ],
+      [
+        444,
+        259,
+        584
+      ],
+      [
+        519,
+        259,
+        584
+      ],
+      [
+        649,
+        277,
+        567
+      ],
+      [
+        751,
+        294,
+        550
+      ],
+      [
+        853,
+        318,
+        526
+      ],
+      [
+        918,
+        341,
+        502
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-227156",
+      "title": "豇豆红釉莱菔瓶",
+      "titleZh": "豇豆红釉莱菔瓶",
+      "period": "清康熙",
+      "periodZh": "清康熙",
+      "dateLabel": "清康熙",
+      "culture": "China",
+      "medium": "景德镇窑豇豆红釉瓷",
+      "mediumZh": "景德镇窑豇豆红釉瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "故00148318",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/227156.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/15521[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：郭玉昆",
+      "shape": "高肩",
+      "jingdezhen": true
+    }
+  },
+  {
+    "width": 792,
+    "height": 1024,
+    "rows": [
+      [
+        283,
+        321,
+        512
+      ],
+      [
+        307,
+        335,
+        495
+      ],
+      [
+        375,
+        345,
+        488
+      ],
+      [
+        423,
+        338,
+        492
+      ],
+      [
+        451,
+        304,
+        522
+      ],
+      [
+        478,
+        273,
+        556
+      ],
+      [
+        532,
+        256,
+        574
+      ],
+      [
+        587,
+        259,
+        570
+      ],
+      [
+        659,
+        280,
+        550
+      ],
+      [
+        744,
+        307,
+        519
+      ],
+      [
+        836,
+        321,
+        502
+      ],
+      [
+        901,
+        321,
+        522
+      ],
+      [
+        942,
+        307,
+        529
+      ],
+      [
+        959,
+        307,
+        526
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-226751",
+      "title": "郎窑红釉观音瓶",
+      "titleZh": "郎窑红釉观音瓶",
+      "period": "清康熙",
+      "periodZh": "清康熙",
+      "dateLabel": "清康熙",
+      "culture": "China",
+      "medium": "景德镇窑郎窑红釉瓷",
+      "mediumZh": "景德镇窑郎窑红釉瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "故00148232",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/226751.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/143[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：赵宏",
+      "shape": "束腰",
+      "jingdezhen": true
+    }
+  },
+  {
+    "width": 796,
+    "height": 1024,
+    "rows": [
+      [
+        171,
+        294,
+        482
+      ],
+      [
+        205,
+        325,
+        458
+      ],
+      [
+        273,
+        338,
+        441
+      ],
+      [
+        427,
+        335,
+        437
+      ],
+      [
+        509,
+        321,
+        461
+      ],
+      [
+        550,
+        270,
+        519
+      ],
+      [
+        597,
+        236,
+        550
+      ],
+      [
+        666,
+        229,
+        560
+      ],
+      [
+        727,
+        236,
+        550
+      ],
+      [
+        806,
+        256,
+        530
+      ],
+      [
+        864,
+        284,
+        506
+      ],
+      [
+        908,
+        307,
+        475
+      ],
+      [
+        939,
+        311,
+        471
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-226737",
+      "title": "豇豆红釉菊瓣瓶",
+      "titleZh": "豇豆红釉菊瓣瓶",
+      "period": "清康熙",
+      "periodZh": "清康熙",
+      "dateLabel": "清康熙",
+      "culture": "China",
+      "medium": "景德镇窑豇豆红釉瓷",
+      "mediumZh": "景德镇窑豇豆红釉瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "故00148273",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/226737.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/145[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：郭玉昆",
+      "shape": "高肩",
+      "jingdezhen": true
+    }
+  },
+  {
+    "width": 809,
+    "height": 1024,
+    "rows": [
+      [
+        273,
+        290,
+        474
+      ],
+      [
+        341,
+        297,
+        468
+      ],
+      [
+        399,
+        294,
+        474
+      ],
+      [
+        478,
+        259,
+        512
+      ],
+      [
+        539,
+        239,
+        536
+      ],
+      [
+        584,
+        236,
+        539
+      ],
+      [
+        631,
+        246,
+        529
+      ],
+      [
+        693,
+        276,
+        502
+      ],
+      [
+        741,
+        290,
+        492
+      ],
+      [
+        788,
+        290,
+        492
+      ],
+      [
+        806,
+        294,
+        488
+      ],
+      [
+        816,
+        283,
+        478
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-227722",
+      "title": "绿哥釉小橄榄瓶",
+      "titleZh": "绿哥釉小橄榄瓶",
+      "period": "清雍正",
+      "periodZh": "清雍正",
+      "dateLabel": "清雍正",
+      "culture": "China",
+      "medium": "景德镇窑绿哥釉瓷",
+      "mediumZh": "景德镇窑绿哥釉瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "资新00001377",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/227722.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/53489[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：高晓然",
+      "shape": "鼓腹",
+      "jingdezhen": true
+    }
+  },
+  {
+    "width": 694,
+    "height": 1024,
+    "rows": [
+      [
+        160,
+        239,
+        451
+      ],
+      [
+        205,
+        277,
+        424
+      ],
+      [
+        307,
+        294,
+        407
+      ],
+      [
+        410,
+        287,
+        407
+      ],
+      [
+        437,
+        246,
+        451
+      ],
+      [
+        464,
+        212,
+        485
+      ],
+      [
+        519,
+        185,
+        509
+      ],
+      [
+        594,
+        181,
+        516
+      ],
+      [
+        696,
+        191,
+        513
+      ],
+      [
+        795,
+        202,
+        485
+      ],
+      [
+        853,
+        222,
+        472
+      ],
+      [
+        905,
+        253,
+        434
+      ],
+      [
+        932,
+        253,
+        444
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-227270",
+      "title": "矾红彩甘藤纹瓶",
+      "titleZh": "矾红彩甘藤纹瓶",
+      "period": "清雍正",
+      "periodZh": "清雍正",
+      "dateLabel": "清雍正",
+      "culture": "China",
+      "medium": "景德镇窑矾红彩瓷",
+      "mediumZh": "景德镇窑矾红彩瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "故00151971",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/227270.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/24028[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：赵小春",
+      "shape": "高肩",
+      "jingdezhen": true
+    }
+  },
+  {
+    "width": 737,
+    "height": 1024,
+    "rows": [
+      [
+        109,
+        235,
+        485
+      ],
+      [
+        143,
+        263,
+        461
+      ],
+      [
+        177,
+        273,
+        447
+      ],
+      [
+        307,
+        273,
+        447
+      ],
+      [
+        345,
+        266,
+        457
+      ],
+      [
+        379,
+        218,
+        508
+      ],
+      [
+        437,
+        191,
+        529
+      ],
+      [
+        498,
+        188,
+        536
+      ],
+      [
+        587,
+        201,
+        529
+      ],
+      [
+        689,
+        212,
+        519
+      ],
+      [
+        802,
+        235,
+        512
+      ],
+      [
+        884,
+        249,
+        495
+      ],
+      [
+        945,
+        266,
+        478
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-227269",
+      "title": "矾红彩鱼藻纹瓶",
+      "titleZh": "矾红彩鱼藻纹瓶",
+      "period": "清雍正",
+      "periodZh": "清雍正",
+      "dateLabel": "清雍正",
+      "culture": "China",
+      "medium": "景德镇窑矾红彩瓷",
+      "mediumZh": "景德镇窑矾红彩瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "新00038835",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/227269.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/24050[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：蔡毅",
+      "shape": "高肩",
+      "jingdezhen": true
+    }
+  },
+  {
+    "width": 790,
+    "height": 1024,
+    "rows": [
+      [
+        276,
+        321,
+        441
+      ],
+      [
+        311,
+        325,
+        438
+      ],
+      [
+        338,
+        274,
+        486
+      ],
+      [
+        369,
+        236,
+        527
+      ],
+      [
+        416,
+        209,
+        551
+      ],
+      [
+        488,
+        205,
+        554
+      ],
+      [
+        567,
+        222,
+        537
+      ],
+      [
+        666,
+        263,
+        510
+      ],
+      [
+        734,
+        284,
+        492
+      ],
+      [
+        802,
+        270,
+        489
+      ],
+      [
+        853,
+        270,
+        492
+      ],
+      [
+        881,
+        270,
+        492
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-227061",
+      "title": "粉彩人鹿纹梅瓶",
+      "titleZh": "粉彩人鹿纹梅瓶",
+      "period": "清雍正",
+      "periodZh": "清雍正",
+      "dateLabel": "清雍正",
+      "culture": "China",
+      "medium": "景德镇窑粉彩瓷",
+      "mediumZh": "景德镇窑粉彩瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "新00142059",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/227061.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/15430[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：董健丽",
+      "shape": "高肩",
+      "jingdezhen": true
+    }
+  },
+  {
+    "width": 788,
+    "height": 1024,
+    "rows": [
+      [
+        283,
+        331,
+        464
+      ],
+      [
+        369,
+        341,
+        464
+      ],
+      [
+        457,
+        338,
+        464
+      ],
+      [
+        519,
+        314,
+        478
+      ],
+      [
+        556,
+        259,
+        525
+      ],
+      [
+        604,
+        194,
+        590
+      ],
+      [
+        662,
+        171,
+        617
+      ],
+      [
+        720,
+        164,
+        621
+      ],
+      [
+        775,
+        174,
+        611
+      ],
+      [
+        829,
+        198,
+        590
+      ],
+      [
+        877,
+        242,
+        556
+      ],
+      [
+        918,
+        283,
+        481
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-227049",
+      "title": "粉彩婴戏天球瓶",
+      "titleZh": "粉彩婴戏天球瓶",
+      "period": "清乾隆",
+      "periodZh": "清乾隆",
+      "dateLabel": "清乾隆",
+      "culture": "China",
+      "medium": "景德镇窑粉彩瓷",
+      "mediumZh": "景德镇窑粉彩瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "新00107349",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/227049.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/15591[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：董健丽",
+      "shape": "圆腹",
+      "jingdezhen": true
+    }
+  },
+  {
+    "width": 776,
+    "height": 1024,
+    "rows": [
+      [
+        253,
+        315,
+        468
+      ],
+      [
+        287,
+        335,
+        451
+      ],
+      [
+        338,
+        338,
+        441
+      ],
+      [
+        372,
+        318,
+        461
+      ],
+      [
+        420,
+        253,
+        523
+      ],
+      [
+        478,
+        222,
+        554
+      ],
+      [
+        546,
+        215,
+        561
+      ],
+      [
+        621,
+        215,
+        557
+      ],
+      [
+        686,
+        236,
+        547
+      ],
+      [
+        758,
+        250,
+        530
+      ],
+      [
+        833,
+        284,
+        499
+      ],
+      [
+        891,
+        301,
+        465
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-226704",
+      "title": "珐琅彩花卉纹瓶",
+      "titleZh": "珐琅彩花卉纹瓶",
+      "period": "清乾隆",
+      "periodZh": "清乾隆",
+      "dateLabel": "清乾隆",
+      "culture": "China",
+      "medium": "景德镇窑珐琅彩瓷",
+      "mediumZh": "景德镇窑珐琅彩瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "新00118045",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/226704.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/51[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：高晓然",
+      "shape": "高肩",
+      "jingdezhen": true
+    }
+  },
+  {
+    "width": 800,
+    "height": 1024,
+    "rows": [
+      [
+        294,
+        328,
+        513
+      ],
+      [
+        331,
+        369,
+        472
+      ],
+      [
+        369,
+        373,
+        468
+      ],
+      [
+        433,
+        359,
+        482
+      ],
+      [
+        488,
+        325,
+        516
+      ],
+      [
+        560,
+        277,
+        564
+      ],
+      [
+        642,
+        239,
+        602
+      ],
+      [
+        720,
+        226,
+        609
+      ],
+      [
+        775,
+        232,
+        612
+      ],
+      [
+        826,
+        256,
+        588
+      ],
+      [
+        877,
+        311,
+        533
+      ],
+      [
+        915,
+        304,
+        547
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-227335",
+      "title": "霁红釉玉壶春瓶",
+      "titleZh": "霁红釉玉壶春瓶",
+      "period": "清同治",
+      "periodZh": "清同治",
+      "dateLabel": "清同治",
+      "culture": "China",
+      "medium": "景德镇窑霁红釉瓷",
+      "mediumZh": "景德镇窑霁红釉瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "故00162375",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/227335.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/24160[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：赵小春",
+      "shape": "梨形",
+      "jingdezhen": true
+    }
+  },
+  {
+    "width": 802,
+    "height": 1024,
+    "rows": [
+      [
+        208,
+        311,
+        488
+      ],
+      [
+        259,
+        345,
+        468
+      ],
+      [
+        321,
+        355,
+        457
+      ],
+      [
+        420,
+        338,
+        457
+      ],
+      [
+        512,
+        324,
+        481
+      ],
+      [
+        563,
+        253,
+        560
+      ],
+      [
+        621,
+        195,
+        597
+      ],
+      [
+        683,
+        177,
+        621
+      ],
+      [
+        744,
+        181,
+        611
+      ],
+      [
+        802,
+        222,
+        584
+      ],
+      [
+        867,
+        287,
+        505
+      ],
+      [
+        915,
+        283,
+        515
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-226902",
+      "title": "青花云龙纹赏瓶",
+      "titleZh": "青花云龙纹赏瓶",
+      "period": "清同治",
+      "periodZh": "清同治",
+      "dateLabel": "清同治",
+      "culture": "China",
+      "medium": "景德镇窑青花瓷",
+      "mediumZh": "景德镇窑青花瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "新00041254",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/226902.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/3677[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：陈润民",
+      "shape": "圆腹",
+      "jingdezhen": true
+    }
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "rows": [
+      [
+        157,
+        294,
+        457
+      ],
+      [
+        253,
+        307,
+        447
+      ],
+      [
+        335,
+        304,
+        444
+      ],
+      [
+        406,
+        294,
+        461
+      ],
+      [
+        468,
+        222,
+        543
+      ],
+      [
+        515,
+        143,
+        614
+      ],
+      [
+        577,
+        96,
+        662
+      ],
+      [
+        645,
+        79,
+        679
+      ],
+      [
+        710,
+        82,
+        666
+      ],
+      [
+        775,
+        116,
+        638
+      ],
+      [
+        840,
+        177,
+        573
+      ],
+      [
+        887,
+        253,
+        481
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-227655",
+      "title": "青花云龙纹天球瓶",
+      "titleZh": "青花云龙纹天球瓶",
+      "period": "明永乐",
+      "periodZh": "明永乐",
+      "dateLabel": "明永乐",
+      "culture": "China",
+      "medium": "景德镇窑青花瓷",
+      "mediumZh": "景德镇窑青花瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "故00145568",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/227655.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/52325[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：徐巍",
+      "shape": "圆腹",
+      "jingdezhen": true
+    }
+  },
+  {
+    "width": 823,
+    "height": 1024,
+    "rows": [
+      [
+        150,
+        324,
+        471
+      ],
+      [
+        177,
+        324,
+        468
+      ],
+      [
+        218,
+        311,
+        485
+      ],
+      [
+        256,
+        321,
+        475
+      ],
+      [
+        324,
+        348,
+        451
+      ],
+      [
+        399,
+        352,
+        451
+      ],
+      [
+        485,
+        348,
+        461
+      ],
+      [
+        563,
+        331,
+        482
+      ],
+      [
+        638,
+        287,
+        529
+      ],
+      [
+        703,
+        236,
+        577
+      ],
+      [
+        768,
+        225,
+        591
+      ],
+      [
+        833,
+        239,
+        553
+      ],
+      [
+        881,
+        280,
+        522
+      ],
+      [
+        918,
+        294,
+        526
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-227390",
+      "title": "五彩鱼藻纹蒜头瓶",
+      "titleZh": "五彩鱼藻纹蒜头瓶",
+      "period": "明万历",
+      "periodZh": "明万历",
+      "dateLabel": "明万历",
+      "culture": "China",
+      "medium": "景德镇窑五彩瓷",
+      "mediumZh": "景德镇窑五彩瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "故00145742",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/227390.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/24339[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：陈润民",
+      "shape": "圆腹",
+      "jingdezhen": true
+    }
+  },
+  {
+    "width": 824,
+    "height": 1024,
+    "rows": [
+      [
+        137,
+        325,
+        482
+      ],
+      [
+        164,
+        325,
+        482
+      ],
+      [
+        198,
+        315,
+        492
+      ],
+      [
+        239,
+        328,
+        482
+      ],
+      [
+        307,
+        342,
+        462
+      ],
+      [
+        430,
+        349,
+        458
+      ],
+      [
+        519,
+        335,
+        472
+      ],
+      [
+        608,
+        294,
+        509
+      ],
+      [
+        700,
+        229,
+        581
+      ],
+      [
+        761,
+        212,
+        598
+      ],
+      [
+        826,
+        219,
+        574
+      ],
+      [
+        887,
+        263,
+        530
+      ],
+      [
+        928,
+        274,
+        540
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-226916",
+      "title": "青花鱼藻纹蒜头瓶",
+      "titleZh": "青花鱼藻纹蒜头瓶",
+      "period": "明万历",
+      "periodZh": "明万历",
+      "dateLabel": "明万历",
+      "culture": "China",
+      "medium": "景德镇窑青花瓷",
+      "mediumZh": "景德镇窑青花瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "新00124516",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/226916.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/8734[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：冯小琦",
+      "shape": "圆腹",
+      "jingdezhen": true
+    }
+  },
+  {
+    "width": 311,
+    "height": 400,
+    "rows": [
+      [
+        60,
+        133,
+        178
+      ],
+      [
+        73,
+        140,
+        175
+      ],
+      [
+        84,
+        140,
+        175
+      ],
+      [
+        93,
+        109,
+        206
+      ],
+      [
+        109,
+        95,
+        215
+      ],
+      [
+        125,
+        76,
+        236
+      ],
+      [
+        144,
+        76,
+        239
+      ],
+      [
+        172,
+        75,
+        238
+      ],
+      [
+        213,
+        84,
+        227
+      ],
+      [
+        255,
+        95,
+        219
+      ],
+      [
+        300,
+        99,
+        212
+      ],
+      [
+        347,
+        105,
+        206
+      ],
+      [
+        360,
+        105,
+        204
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-226808",
+      "title": "青花龙穿花纹梅瓶",
+      "titleZh": "青花龙穿花纹梅瓶",
+      "period": "明万历",
+      "periodZh": "明万历",
+      "dateLabel": "明万历",
+      "culture": "China",
+      "medium": "景德镇窑青花瓷",
+      "mediumZh": "景德镇窑青花瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "故00144835",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/226808.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/2328.jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：黄卫文",
+      "shape": "高肩",
+      "jingdezhen": true
+    }
+  },
+  {
+    "width": 801,
+    "height": 1024,
+    "rows": [
+      [
+        181,
+        300,
+        498
+      ],
+      [
+        218,
+        324,
+        481
+      ],
+      [
+        324,
+        320,
+        481
+      ],
+      [
+        341,
+        310,
+        494
+      ],
+      [
+        369,
+        262,
+        539
+      ],
+      [
+        420,
+        242,
+        556
+      ],
+      [
+        488,
+        228,
+        576
+      ],
+      [
+        556,
+        239,
+        569
+      ],
+      [
+        649,
+        273,
+        545
+      ],
+      [
+        754,
+        297,
+        515
+      ],
+      [
+        823,
+        317,
+        504
+      ],
+      [
+        884,
+        283,
+        515
+      ],
+      [
+        918,
+        283,
+        518
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-227299",
+      "title": "五彩雉鸡牡丹图瓶",
+      "titleZh": "五彩雉鸡牡丹图瓶",
+      "period": "清康熙",
+      "periodZh": "清康熙",
+      "dateLabel": "清康熙",
+      "culture": "China",
+      "medium": "景德镇窑五彩瓷",
+      "mediumZh": "景德镇窑五彩瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "故00148247",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/227299.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/24016[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：蔡毅",
+      "shape": "束腰",
+      "jingdezhen": true
+    }
+  },
+  {
+    "width": 781,
+    "height": 1024,
+    "rows": [
+      [
+        218,
+        273,
+        522
+      ],
+      [
+        266,
+        290,
+        491
+      ],
+      [
+        324,
+        307,
+        481
+      ],
+      [
+        375,
+        300,
+        488
+      ],
+      [
+        440,
+        259,
+        532
+      ],
+      [
+        505,
+        194,
+        604
+      ],
+      [
+        560,
+        153,
+        655
+      ],
+      [
+        618,
+        126,
+        679
+      ],
+      [
+        683,
+        130,
+        672
+      ],
+      [
+        741,
+        160,
+        638
+      ],
+      [
+        809,
+        252,
+        542
+      ],
+      [
+        847,
+        239,
+        563
+      ],
+      [
+        867,
+        242,
+        552
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-227163",
+      "title": "窑变釉弦纹撇口瓶",
+      "titleZh": "窑变釉弦纹撇口瓶",
+      "period": "清雍正",
+      "periodZh": "清雍正",
+      "dateLabel": "清雍正",
+      "culture": "China",
+      "medium": "景德镇窑窑变釉瓷",
+      "mediumZh": "景德镇窑窑变釉瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "故00151947",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/227163.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/15577[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：郭玉昆",
+      "shape": "鼓腹",
+      "jingdezhen": true
+    }
+  },
+  {
+    "width": 306,
+    "height": 400,
+    "rows": [
+      [
+        47,
+        122,
+        194
+      ],
+      [
+        55,
+        124,
+        194
+      ],
+      [
+        65,
+        137,
+        182
+      ],
+      [
+        120,
+        137,
+        181
+      ],
+      [
+        159,
+        130,
+        188
+      ],
+      [
+        176,
+        118,
+        198
+      ],
+      [
+        201,
+        93,
+        224
+      ],
+      [
+        229,
+        82,
+        234
+      ],
+      [
+        253,
+        84,
+        233
+      ],
+      [
+        281,
+        102,
+        222
+      ],
+      [
+        321,
+        116,
+        197
+      ],
+      [
+        344,
+        117,
+        201
+      ],
+      [
+        360,
+        114,
+        208
+      ],
+      [
+        369,
+        112,
+        208
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-227029",
+      "title": "粉彩牡丹纹盘口瓶",
+      "titleZh": "粉彩牡丹纹盘口瓶",
+      "period": "清雍正",
+      "periodZh": "清雍正",
+      "dateLabel": "清雍正",
+      "culture": "China",
+      "medium": "景德镇窑粉彩瓷",
+      "mediumZh": "景德镇窑粉彩瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "新00155428",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/227029.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/15483.jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：董健丽",
+      "shape": "长颈",
+      "jingdezhen": true
+    }
+  },
+  {
+    "width": 801,
+    "height": 1024,
+    "rows": [
+      [
+        191,
+        314,
+        467
+      ],
+      [
+        218,
+        327,
+        457
+      ],
+      [
+        246,
+        331,
+        460
+      ],
+      [
+        270,
+        239,
+        542
+      ],
+      [
+        297,
+        198,
+        596
+      ],
+      [
+        341,
+        153,
+        631
+      ],
+      [
+        399,
+        143,
+        644
+      ],
+      [
+        481,
+        157,
+        634
+      ],
+      [
+        553,
+        174,
+        614
+      ],
+      [
+        649,
+        208,
+        579
+      ],
+      [
+        758,
+        259,
+        532
+      ],
+      [
+        836,
+        259,
+        515
+      ],
+      [
+        925,
+        252,
+        539
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-227028",
+      "title": "釉里红海水龙纹瓶",
+      "titleZh": "釉里红海水龙纹瓶",
+      "period": "清雍正",
+      "periodZh": "清雍正",
+      "dateLabel": "清雍正",
+      "culture": "China",
+      "medium": "景德镇窑釉里红瓷",
+      "mediumZh": "景德镇窑釉里红瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "新00142087",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/227028.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/15481[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：董健丽",
+      "shape": "高肩",
+      "jingdezhen": true
+    }
+  },
+  {
+    "width": 816,
+    "height": 1024,
+    "rows": [
+      [
+        239,
+        338,
+        478
+      ],
+      [
+        266,
+        352,
+        468
+      ],
+      [
+        300,
+        341,
+        475
+      ],
+      [
+        324,
+        270,
+        550
+      ],
+      [
+        358,
+        219,
+        594
+      ],
+      [
+        410,
+        181,
+        635
+      ],
+      [
+        481,
+        195,
+        621
+      ],
+      [
+        563,
+        229,
+        584
+      ],
+      [
+        652,
+        259,
+        567
+      ],
+      [
+        744,
+        280,
+        536
+      ],
+      [
+        836,
+        280,
+        539
+      ],
+      [
+        884,
+        270,
+        557
+      ],
+      [
+        901,
+        277,
+        553
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-227016",
+      "title": "斗彩缠枝花纹梅瓶",
+      "titleZh": "斗彩缠枝花纹梅瓶",
+      "period": "清雍正",
+      "periodZh": "清雍正",
+      "dateLabel": "清雍正",
+      "culture": "China",
+      "medium": "景德镇窑斗彩瓷",
+      "mediumZh": "景德镇窑斗彩瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "故00151900",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/227016.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/15066[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：徐巍",
+      "shape": "高肩",
+      "jingdezhen": true
+    }
+  },
+  {
+    "width": 840,
+    "height": 1024,
+    "rows": [
+      [
+        205,
+        345,
+        519
+      ],
+      [
+        273,
+        352,
+        512
+      ],
+      [
+        369,
+        348,
+        516
+      ],
+      [
+        433,
+        328,
+        529
+      ],
+      [
+        515,
+        290,
+        567
+      ],
+      [
+        580,
+        273,
+        587
+      ],
+      [
+        649,
+        273,
+        587
+      ],
+      [
+        717,
+        287,
+        580
+      ],
+      [
+        802,
+        318,
+        553
+      ],
+      [
+        870,
+        328,
+        536
+      ],
+      [
+        915,
+        321,
+        526
+      ],
+      [
+        949,
+        324,
+        522
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-226779",
+      "title": "珐琅彩松竹梅纹瓶",
+      "titleZh": "珐琅彩松竹梅纹瓶",
+      "period": "清雍正",
+      "periodZh": "清雍正",
+      "dateLabel": "清雍正",
+      "culture": "China",
+      "medium": "景德镇窑珐琅彩瓷",
+      "mediumZh": "景德镇窑珐琅彩瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "故00151990",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/226779.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/158[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：蔡毅",
+      "shape": "长颈",
+      "jingdezhen": true
+    }
+  },
+  {
+    "width": 320,
+    "height": 400,
+    "rows": [
+      [
+        61,
+        143,
+        177
+      ],
+      [
+        121,
+        143,
+        177
+      ],
+      [
+        167,
+        139,
+        179
+      ],
+      [
+        197,
+        132,
+        187
+      ],
+      [
+        215,
+        117,
+        201
+      ],
+      [
+        235,
+        96,
+        223
+      ],
+      [
+        255,
+        83,
+        236
+      ],
+      [
+        281,
+        76,
+        243
+      ],
+      [
+        307,
+        77,
+        241
+      ],
+      [
+        328,
+        91,
+        233
+      ],
+      [
+        359,
+        113,
+        207
+      ],
+      [
+        369,
+        115,
+        204
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-226714",
+      "title": "粉彩桃花纹直颈瓶",
+      "titleZh": "粉彩桃花纹直颈瓶",
+      "period": "清雍正",
+      "periodZh": "清雍正",
+      "dateLabel": "清雍正",
+      "culture": "China",
+      "medium": "景德镇窑粉彩瓷",
+      "mediumZh": "景德镇窑粉彩瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "新00118001",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/226714.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/169.jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：徐巍",
+      "shape": "长颈",
+      "jingdezhen": true
+    }
+  },
+  {
+    "width": 795,
+    "height": 1024,
+    "rows": [
+      [
+        236,
+        324,
+        464
+      ],
+      [
+        324,
+        331,
+        457
+      ],
+      [
+        430,
+        338,
+        457
+      ],
+      [
+        481,
+        310,
+        471
+      ],
+      [
+        515,
+        259,
+        515
+      ],
+      [
+        560,
+        215,
+        583
+      ],
+      [
+        621,
+        171,
+        614
+      ],
+      [
+        686,
+        164,
+        618
+      ],
+      [
+        744,
+        174,
+        604
+      ],
+      [
+        799,
+        205,
+        577
+      ],
+      [
+        847,
+        256,
+        525
+      ],
+      [
+        877,
+        304,
+        478
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-226713",
+      "title": "粉彩蟠桃纹天球瓶",
+      "titleZh": "粉彩蟠桃纹天球瓶",
+      "period": "清雍正",
+      "periodZh": "清雍正",
+      "dateLabel": "清雍正",
+      "culture": "China",
+      "medium": "景德镇窑粉彩瓷",
+      "mediumZh": "景德镇窑粉彩瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "新00046104",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/226713.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/167[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：董健丽",
+      "shape": "圆腹",
+      "jingdezhen": true
+    }
+  },
+  {
+    "width": 787,
+    "height": 1024,
+    "rows": [
+      [
+        181,
+        245,
+        531
+      ],
+      [
+        215,
+        269,
+        508
+      ],
+      [
+        242,
+        266,
+        511
+      ],
+      [
+        294,
+        211,
+        562
+      ],
+      [
+        348,
+        187,
+        589
+      ],
+      [
+        416,
+        174,
+        600
+      ],
+      [
+        488,
+        184,
+        589
+      ],
+      [
+        570,
+        218,
+        555
+      ],
+      [
+        645,
+        252,
+        521
+      ],
+      [
+        717,
+        269,
+        501
+      ],
+      [
+        799,
+        269,
+        501
+      ],
+      [
+        833,
+        259,
+        511
+      ],
+      [
+        867,
+        238,
+        531
+      ],
+      [
+        894,
+        245,
+        525
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-227724",
+      "title": "黄地三彩梅鹊纹瓶",
+      "titleZh": "黄地三彩梅鹊纹瓶",
+      "period": "清乾隆",
+      "periodZh": "清乾隆",
+      "dateLabel": "清乾隆",
+      "culture": "China",
+      "medium": "景德镇窑三彩瓷",
+      "mediumZh": "景德镇窑三彩瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "新00109668",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/227724.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/53486[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：高晓然",
+      "shape": "束腰",
+      "jingdezhen": true
+    }
+  },
+  {
+    "width": 787,
+    "height": 1024,
+    "rows": [
+      [
+        280,
+        334,
+        450
+      ],
+      [
+        338,
+        330,
+        446
+      ],
+      [
+        362,
+        279,
+        497
+      ],
+      [
+        389,
+        225,
+        552
+      ],
+      [
+        451,
+        201,
+        583
+      ],
+      [
+        505,
+        194,
+        583
+      ],
+      [
+        570,
+        211,
+        569
+      ],
+      [
+        679,
+        249,
+        531
+      ],
+      [
+        751,
+        269,
+        514
+      ],
+      [
+        823,
+        279,
+        511
+      ],
+      [
+        877,
+        279,
+        511
+      ],
+      [
+        905,
+        273,
+        518
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-227081",
+      "title": "釉里红三果纹梅瓶",
+      "titleZh": "釉里红三果纹梅瓶",
+      "period": "清乾隆",
+      "periodZh": "清乾隆",
+      "dateLabel": "清乾隆",
+      "culture": "China",
+      "medium": "景德镇窑釉里红瓷",
+      "mediumZh": "景德镇窑釉里红瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "新00096001",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/227081.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/15441[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：董健丽",
+      "shape": "高肩",
+      "jingdezhen": true
+    }
+  },
+  {
+    "width": 818,
+    "height": 1024,
+    "rows": [
+      [
+        174,
+        324,
+        515
+      ],
+      [
+        253,
+        344,
+        481
+      ],
+      [
+        307,
+        348,
+        477
+      ],
+      [
+        413,
+        348,
+        470
+      ],
+      [
+        485,
+        331,
+        484
+      ],
+      [
+        543,
+        276,
+        528
+      ],
+      [
+        614,
+        194,
+        607
+      ],
+      [
+        676,
+        177,
+        634
+      ],
+      [
+        724,
+        167,
+        627
+      ],
+      [
+        785,
+        184,
+        617
+      ],
+      [
+        853,
+        256,
+        556
+      ],
+      [
+        887,
+        279,
+        528
+      ],
+      [
+        935,
+        273,
+        521
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-226899",
+      "title": "青花缠枝莲纹赏瓶",
+      "titleZh": "青花缠枝莲纹赏瓶",
+      "period": "清光绪",
+      "periodZh": "清光绪",
+      "dateLabel": "清光绪",
+      "culture": "China",
+      "medium": "景德镇窑青花瓷",
+      "mediumZh": "景德镇窑青花瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "故00163170",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/226899.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/8625[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：陈润民",
+      "shape": "圆腹",
+      "jingdezhen": true
+    }
+  },
+  {
+    "width": 863,
+    "height": 1024,
+    "rows": [
+      [
+        157,
+        382,
+        515
+      ],
+      [
+        208,
+        382,
+        515
+      ],
+      [
+        239,
+        321,
+        587
+      ],
+      [
+        283,
+        235,
+        652
+      ],
+      [
+        335,
+        211,
+        686
+      ],
+      [
+        403,
+        194,
+        699
+      ],
+      [
+        464,
+        208,
+        696
+      ],
+      [
+        546,
+        232,
+        669
+      ],
+      [
+        655,
+        269,
+        638
+      ],
+      [
+        734,
+        290,
+        607
+      ],
+      [
+        819,
+        304,
+        607
+      ],
+      [
+        901,
+        310,
+        600
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-226792",
+      "title": "青花折枝花果纹梅瓶",
+      "titleZh": "青花折枝花果纹梅瓶",
+      "period": "明永乐",
+      "periodZh": "明永乐",
+      "dateLabel": "明永乐",
+      "culture": "China",
+      "medium": "景德镇窑青花瓷",
+      "mediumZh": "景德镇窑青花瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "新00081161",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/226792.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/127[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：杨静荣",
+      "shape": "高肩",
+      "jingdezhen": true
+    }
+  },
+  {
+    "width": 316,
+    "height": 400,
+    "rows": [
+      [
+        45,
+        131,
+        179
+      ],
+      [
+        55,
+        129,
+        181
+      ],
+      [
+        67,
+        136,
+        175
+      ],
+      [
+        80,
+        101,
+        203
+      ],
+      [
+        99,
+        80,
+        225
+      ],
+      [
+        120,
+        69,
+        240
+      ],
+      [
+        145,
+        67,
+        241
+      ],
+      [
+        176,
+        72,
+        239
+      ],
+      [
+        215,
+        84,
+        225
+      ],
+      [
+        264,
+        100,
+        212
+      ],
+      [
+        301,
+        109,
+        203
+      ],
+      [
+        335,
+        108,
+        199
+      ],
+      [
+        352,
+        105,
+        200
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-226906",
+      "title": "青花缠枝花卉纹梅瓶",
+      "titleZh": "青花缠枝花卉纹梅瓶",
+      "period": "明宣德",
+      "periodZh": "明宣德",
+      "dateLabel": "明宣德",
+      "culture": "China",
+      "medium": "景德镇窑青花瓷",
+      "mediumZh": "景德镇窑青花瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "故00145561",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/226906.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/5793.jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：冯小琦",
+      "shape": "高肩",
+      "jingdezhen": true
+    }
+  },
+  {
+    "width": 798,
+    "height": 1024,
+    "rows": [
+      [
+        218,
+        300,
+        488
+      ],
+      [
+        253,
+        338,
+        454
+      ],
+      [
+        297,
+        358,
+        440
+      ],
+      [
+        375,
+        361,
+        440
+      ],
+      [
+        464,
+        338,
+        464
+      ],
+      [
+        563,
+        269,
+        522
+      ],
+      [
+        659,
+        218,
+        580
+      ],
+      [
+        737,
+        205,
+        587
+      ],
+      [
+        795,
+        211,
+        583
+      ],
+      [
+        847,
+        239,
+        552
+      ],
+      [
+        887,
+        276,
+        515
+      ],
+      [
+        915,
+        276,
+        508
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-227555",
+      "title": "釉里红地白花暗刻牡丹纹玉壶春瓶",
+      "titleZh": "釉里红地白花暗刻牡丹纹玉壶春瓶",
+      "period": "元",
+      "periodZh": "元",
+      "dateLabel": "元",
+      "culture": "China",
+      "medium": "景德镇窑釉里红瓷",
+      "mediumZh": "景德镇窑釉里红瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "故00145504",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/227555.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/24653[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：王光尧",
+      "shape": "梨形",
+      "jingdezhen": true
+    }
+  },
+  {
+    "width": 821,
+    "height": 1024,
+    "rows": [
+      [
+        249,
+        313,
+        497
+      ],
+      [
+        283,
+        344,
+        467
+      ],
+      [
+        345,
+        358,
+        453
+      ],
+      [
+        444,
+        354,
+        456
+      ],
+      [
+        512,
+        330,
+        477
+      ],
+      [
+        614,
+        269,
+        538
+      ],
+      [
+        689,
+        245,
+        562
+      ],
+      [
+        748,
+        228,
+        576
+      ],
+      [
+        806,
+        242,
+        562
+      ],
+      [
+        857,
+        273,
+        531
+      ],
+      [
+        891,
+        293,
+        508
+      ],
+      [
+        911,
+        307,
+        511
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-226782",
+      "title": "景德镇窑釉里红划花兔纹玉壶春瓶",
+      "titleZh": "景德镇窑釉里红划花兔纹玉壶春瓶",
+      "period": "元",
+      "periodZh": "元",
+      "dateLabel": "元",
+      "culture": "China",
+      "medium": "景德镇窑釉里红瓷",
+      "mediumZh": "景德镇窑釉里红瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "新00141858",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/226782.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/122[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：吕成龙",
+      "shape": "梨形",
+      "jingdezhen": true
+    }
+  },
+  {
+    "width": 796,
+    "height": 1024,
+    "rows": [
+      [
+        212,
+        362,
+        454
+      ],
+      [
+        253,
+        362,
+        454
+      ],
+      [
+        287,
+        287,
+        536
+      ],
+      [
+        331,
+        225,
+        577
+      ],
+      [
+        386,
+        208,
+        594
+      ],
+      [
+        444,
+        205,
+        594
+      ],
+      [
+        546,
+        222,
+        581
+      ],
+      [
+        649,
+        246,
+        557
+      ],
+      [
+        734,
+        266,
+        533
+      ],
+      [
+        819,
+        280,
+        506
+      ],
+      [
+        887,
+        290,
+        512
+      ],
+      [
+        935,
+        301,
+        506
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-226706",
+      "title": "景德镇窑青花海水白龙纹八方梅瓶",
+      "titleZh": "景德镇窑青花海水白龙纹八方梅瓶",
+      "period": "元",
+      "periodZh": "元",
+      "dateLabel": "元",
+      "culture": "China",
+      "medium": "景德镇窑青花瓷",
+      "mediumZh": "景德镇窑青花瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "新00156158",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/226706.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/3[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：徐巍",
+      "shape": "高肩",
+      "jingdezhen": true
+    }
+  },
+  {
+    "width": 778,
+    "height": 1024,
+    "rows": [
+      [
+        167,
+        311,
+        471
+      ],
+      [
+        188,
+        328,
+        457
+      ],
+      [
+        205,
+        331,
+        454
+      ],
+      [
+        229,
+        263,
+        529
+      ],
+      [
+        276,
+        160,
+        614
+      ],
+      [
+        335,
+        126,
+        648
+      ],
+      [
+        410,
+        113,
+        662
+      ],
+      [
+        488,
+        113,
+        662
+      ],
+      [
+        597,
+        133,
+        642
+      ],
+      [
+        710,
+        164,
+        607
+      ],
+      [
+        836,
+        198,
+        570
+      ],
+      [
+        935,
+        222,
+        539
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-227534",
+      "title": "白釉梅瓶",
+      "titleZh": "白釉梅瓶",
+      "period": "唐",
+      "periodZh": "唐",
+      "dateLabel": "唐",
+      "culture": "China",
+      "medium": "白釉瓷",
+      "mediumZh": "白釉瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "新00136908",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/227534.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/24790[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：徐巍",
+      "shape": "高肩",
+      "jingdezhen": false
+    }
+  },
+  {
+    "width": 822,
+    "height": 1024,
+    "rows": [
+      [
+        259,
+        334,
+        488
+      ],
+      [
+        276,
+        348,
+        474
+      ],
+      [
+        300,
+        358,
+        464
+      ],
+      [
+        314,
+        375,
+        447
+      ],
+      [
+        341,
+        368,
+        454
+      ],
+      [
+        416,
+        297,
+        525
+      ],
+      [
+        512,
+        242,
+        580
+      ],
+      [
+        611,
+        218,
+        600
+      ],
+      [
+        700,
+        218,
+        600
+      ],
+      [
+        782,
+        246,
+        566
+      ],
+      [
+        857,
+        290,
+        525
+      ],
+      [
+        887,
+        304,
+        501
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-227446",
+      "title": "青釉盘口瓶",
+      "titleZh": "青釉盘口瓶",
+      "period": "隋",
+      "periodZh": "隋",
+      "dateLabel": "隋",
+      "culture": "China",
+      "medium": "青釉瓷",
+      "mediumZh": "青釉瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "新00153491",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/227446.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/24840[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：徐巍",
+      "shape": "鼓腹",
+      "jingdezhen": false
+    }
+  },
+  {
+    "width": 783,
+    "height": 1024,
+    "rows": [
+      [
+        270,
+        284,
+        530
+      ],
+      [
+        297,
+        311,
+        503
+      ],
+      [
+        335,
+        304,
+        492
+      ],
+      [
+        393,
+        301,
+        503
+      ],
+      [
+        447,
+        239,
+        571
+      ],
+      [
+        505,
+        215,
+        595
+      ],
+      [
+        563,
+        212,
+        602
+      ],
+      [
+        649,
+        219,
+        595
+      ],
+      [
+        730,
+        243,
+        571
+      ],
+      [
+        802,
+        267,
+        554
+      ],
+      [
+        853,
+        284,
+        533
+      ],
+      [
+        887,
+        304,
+        520
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-226742",
+      "title": "邢窑白釉瓶",
+      "titleZh": "邢窑白釉瓶",
+      "period": "唐",
+      "periodZh": "唐",
+      "dateLabel": "唐",
+      "culture": "China",
+      "medium": "白釉瓷",
+      "mediumZh": "白釉瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "新00009720",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/226742.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/73[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：冯小琦",
+      "shape": "高肩",
+      "jingdezhen": false
+    }
+  },
+  {
+    "width": 787,
+    "height": 1024,
+    "rows": [
+      [
+        212,
+        320,
+        470
+      ],
+      [
+        232,
+        327,
+        446
+      ],
+      [
+        270,
+        327,
+        463
+      ],
+      [
+        297,
+        279,
+        511
+      ],
+      [
+        355,
+        215,
+        576
+      ],
+      [
+        410,
+        187,
+        603
+      ],
+      [
+        481,
+        181,
+        610
+      ],
+      [
+        570,
+        191,
+        600
+      ],
+      [
+        672,
+        218,
+        559
+      ],
+      [
+        754,
+        256,
+        535
+      ],
+      [
+        853,
+        293,
+        501
+      ],
+      [
+        905,
+        293,
+        501
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-227581",
+      "title": "黑釉凸线纹瓶",
+      "titleZh": "黑釉凸线纹瓶",
+      "period": "宋",
+      "periodZh": "宋",
+      "dateLabel": "宋",
+      "culture": "China",
+      "medium": "黑釉瓷",
+      "mediumZh": "黑釉瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "新00015447",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/227581.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/24658[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：郭玉昆",
+      "shape": "高肩",
+      "jingdezhen": false
+    }
+  },
+  {
+    "width": 310,
+    "height": 400,
+    "rows": [
+      [
+        67,
+        114,
+        194
+      ],
+      [
+        107,
+        114,
+        196
+      ],
+      [
+        140,
+        111,
+        198
+      ],
+      [
+        181,
+        104,
+        206
+      ],
+      [
+        227,
+        88,
+        224
+      ],
+      [
+        269,
+        68,
+        241
+      ],
+      [
+        300,
+        63,
+        246
+      ],
+      [
+        319,
+        65,
+        243
+      ],
+      [
+        331,
+        75,
+        239
+      ],
+      [
+        341,
+        87,
+        223
+      ],
+      [
+        352,
+        94,
+        214
+      ],
+      [
+        359,
+        96,
+        215
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-227117",
+      "title": "官窑粉青釉瓶",
+      "titleZh": "官窑粉青釉瓶",
+      "period": "宋",
+      "periodZh": "宋",
+      "dateLabel": "宋",
+      "culture": "China",
+      "medium": "粉青釉瓷",
+      "mediumZh": "粉青釉瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "故00145436",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/227117.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/16913.jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：蔡毅",
+      "shape": "梨形",
+      "jingdezhen": false
+    }
+  },
+  {
+    "width": 309,
+    "height": 400,
+    "rows": [
+      [
+        77,
+        131,
+        181
+      ],
+      [
+        89,
+        135,
+        177
+      ],
+      [
+        148,
+        141,
+        173
+      ],
+      [
+        187,
+        141,
+        174
+      ],
+      [
+        207,
+        133,
+        181
+      ],
+      [
+        231,
+        116,
+        200
+      ],
+      [
+        256,
+        100,
+        216
+      ],
+      [
+        283,
+        92,
+        222
+      ],
+      [
+        309,
+        92,
+        224
+      ],
+      [
+        328,
+        101,
+        212
+      ],
+      [
+        344,
+        123,
+        192
+      ],
+      [
+        357,
+        120,
+        192
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-226997",
+      "title": "钧窑月白釉瓶",
+      "titleZh": "钧窑月白釉瓶",
+      "period": "宋",
+      "periodZh": "宋",
+      "dateLabel": "宋",
+      "culture": "China",
+      "medium": "月白釉瓷",
+      "mediumZh": "月白釉瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "故00145450",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/226997.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/13536.jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：郑宏",
+      "shape": "长颈",
+      "jingdezhen": false
+    }
+  },
+  {
+    "width": 818,
+    "height": 1024,
+    "rows": [
+      [
+        154,
+        375,
+        450
+      ],
+      [
+        287,
+        368,
+        457
+      ],
+      [
+        410,
+        365,
+        464
+      ],
+      [
+        515,
+        351,
+        474
+      ],
+      [
+        573,
+        331,
+        491
+      ],
+      [
+        608,
+        279,
+        539
+      ],
+      [
+        662,
+        242,
+        579
+      ],
+      [
+        717,
+        232,
+        590
+      ],
+      [
+        768,
+        235,
+        586
+      ],
+      [
+        823,
+        259,
+        562
+      ],
+      [
+        867,
+        286,
+        528
+      ],
+      [
+        891,
+        293,
+        521
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-226824",
+      "title": "越窑青釉直颈瓶",
+      "titleZh": "越窑青釉直颈瓶",
+      "period": "唐",
+      "periodZh": "唐",
+      "dateLabel": "唐",
+      "culture": "China",
+      "medium": "青釉瓷",
+      "mediumZh": "青釉瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "新00111759",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/226824.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/3518[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：徐巍",
+      "shape": "长颈",
+      "jingdezhen": false
+    }
+  },
+  {
+    "width": 811,
+    "height": 1024,
+    "rows": [
+      [
+        256,
+        375,
+        446
+      ],
+      [
+        341,
+        378,
+        450
+      ],
+      [
+        471,
+        375,
+        457
+      ],
+      [
+        591,
+        365,
+        470
+      ],
+      [
+        618,
+        327,
+        518
+      ],
+      [
+        666,
+        283,
+        562
+      ],
+      [
+        720,
+        266,
+        579
+      ],
+      [
+        758,
+        266,
+        579
+      ],
+      [
+        809,
+        273,
+        569
+      ],
+      [
+        850,
+        293,
+        535
+      ],
+      [
+        874,
+        317,
+        538
+      ],
+      [
+        901,
+        310,
+        535
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-226767",
+      "title": "越窑青釉八棱瓶",
+      "titleZh": "越窑青釉八棱瓶",
+      "period": "唐",
+      "periodZh": "唐",
+      "dateLabel": "唐",
+      "culture": "China",
+      "medium": "青釉瓷",
+      "mediumZh": "青釉瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "新00152932",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/226767.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/72[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：蔡毅",
+      "shape": "长颈",
+      "jingdezhen": false
+    }
+  },
+  {
+    "width": 810,
+    "height": 1024,
+    "rows": [
+      [
+        188,
+        325,
+        496
+      ],
+      [
+        273,
+        328,
+        496
+      ],
+      [
+        468,
+        321,
+        496
+      ],
+      [
+        577,
+        311,
+        506
+      ],
+      [
+        618,
+        291,
+        526
+      ],
+      [
+        686,
+        208,
+        605
+      ],
+      [
+        748,
+        174,
+        646
+      ],
+      [
+        785,
+        174,
+        643
+      ],
+      [
+        823,
+        195,
+        622
+      ],
+      [
+        860,
+        236,
+        581
+      ],
+      [
+        894,
+        253,
+        564
+      ],
+      [
+        911,
+        263,
+        554
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-227507",
+      "title": "官窑青釉蒜头瓶",
+      "titleZh": "官窑青釉蒜头瓶",
+      "period": "宋",
+      "periodZh": "宋",
+      "dateLabel": "宋",
+      "culture": "China",
+      "medium": "青釉瓷",
+      "mediumZh": "青釉瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "故00145311",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/227507.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/24638[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：刘伟",
+      "shape": "长颈",
+      "jingdezhen": false
+    }
+  },
+  {
+    "width": 839,
+    "height": 1024,
+    "rows": [
+      [
+        150,
+        286,
+        529
+      ],
+      [
+        181,
+        321,
+        495
+      ],
+      [
+        239,
+        331,
+        481
+      ],
+      [
+        420,
+        331,
+        488
+      ],
+      [
+        580,
+        324,
+        501
+      ],
+      [
+        614,
+        252,
+        580
+      ],
+      [
+        655,
+        191,
+        634
+      ],
+      [
+        707,
+        164,
+        662
+      ],
+      [
+        761,
+        153,
+        668
+      ],
+      [
+        819,
+        184,
+        638
+      ],
+      [
+        857,
+        215,
+        593
+      ],
+      [
+        894,
+        246,
+        580
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-226729",
+      "title": "哥窑青釉弦纹瓶",
+      "titleZh": "哥窑青釉弦纹瓶",
+      "period": "宋",
+      "periodZh": "宋",
+      "dateLabel": "宋",
+      "culture": "China",
+      "medium": "青釉瓷",
+      "mediumZh": "青釉瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "新00140824",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/226729.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/94[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：杨静荣",
+      "shape": "扁腹",
+      "jingdezhen": false
+    }
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "rows": [
+      [
+        290,
+        335,
+        423
+      ],
+      [
+        311,
+        348,
+        410
+      ],
+      [
+        324,
+        341,
+        410
+      ],
+      [
+        345,
+        287,
+        474
+      ],
+      [
+        393,
+        242,
+        515
+      ],
+      [
+        457,
+        222,
+        543
+      ],
+      [
+        522,
+        218,
+        543
+      ],
+      [
+        597,
+        232,
+        532
+      ],
+      [
+        676,
+        253,
+        509
+      ],
+      [
+        754,
+        283,
+        481
+      ],
+      [
+        819,
+        304,
+        461
+      ],
+      [
+        853,
+        311,
+        454
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-227941",
+      "title": "钧窑月白釉梅瓶",
+      "titleZh": "钧窑月白釉梅瓶",
+      "period": "北宋或金（存疑）",
+      "periodZh": "北宋或金（存疑）",
+      "dateLabel": "北宋或金（存疑）",
+      "culture": "China",
+      "medium": "月白釉瓷",
+      "mediumZh": "月白釉瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "故00145505",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/227941.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/60091[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：李卫东",
+      "shape": "高肩",
+      "jingdezhen": false
+    }
+  },
+  {
+    "width": 282,
+    "height": 400,
+    "rows": [
+      [
+        47,
+        113,
+        164
+      ],
+      [
+        97,
+        112,
+        165
+      ],
+      [
+        155,
+        106,
+        172
+      ],
+      [
+        164,
+        88,
+        190
+      ],
+      [
+        171,
+        104,
+        170
+      ],
+      [
+        188,
+        96,
+        172
+      ],
+      [
+        203,
+        77,
+        194
+      ],
+      [
+        227,
+        67,
+        206
+      ],
+      [
+        255,
+        64,
+        208
+      ],
+      [
+        283,
+        72,
+        201
+      ],
+      [
+        333,
+        89,
+        181
+      ],
+      [
+        373,
+        97,
+        174
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-227867",
+      "title": "龙泉窑青釉净瓶",
+      "titleZh": "龙泉窑青釉净瓶",
+      "period": "元",
+      "periodZh": "元",
+      "dateLabel": "元",
+      "culture": "China",
+      "medium": "粉青釉瓷",
+      "mediumZh": "粉青釉瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "故00145509",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/227867.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/57167.jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：吕成龙",
+      "shape": "长颈",
+      "jingdezhen": false
+    }
+  },
+  {
+    "width": 805,
+    "height": 1024,
+    "rows": [
+      [
+        276,
+        290,
+        529
+      ],
+      [
+        304,
+        331,
+        484
+      ],
+      [
+        427,
+        334,
+        481
+      ],
+      [
+        539,
+        327,
+        498
+      ],
+      [
+        570,
+        273,
+        553
+      ],
+      [
+        594,
+        259,
+        563
+      ],
+      [
+        638,
+        252,
+        566
+      ],
+      [
+        700,
+        252,
+        570
+      ],
+      [
+        758,
+        256,
+        566
+      ],
+      [
+        812,
+        263,
+        556
+      ],
+      [
+        850,
+        266,
+        553
+      ],
+      [
+        884,
+        273,
+        546
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-227552",
+      "title": "龙泉窑青釉盘口瓶",
+      "titleZh": "龙泉窑青釉盘口瓶",
+      "period": "宋",
+      "periodZh": "宋",
+      "dateLabel": "宋",
+      "culture": "China",
+      "medium": "青釉瓷",
+      "mediumZh": "青釉瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "故00145407",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/227552.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/24965[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：徐巍",
+      "shape": "长颈",
+      "jingdezhen": false
+    }
+  },
+  {
+    "width": 915,
+    "height": 1024,
+    "rows": [
+      [
+        246,
+        300,
+        615
+      ],
+      [
+        276,
+        297,
+        621
+      ],
+      [
+        314,
+        348,
+        570
+      ],
+      [
+        362,
+        345,
+        570
+      ],
+      [
+        403,
+        256,
+        656
+      ],
+      [
+        457,
+        188,
+        720
+      ],
+      [
+        529,
+        157,
+        751
+      ],
+      [
+        597,
+        157,
+        755
+      ],
+      [
+        676,
+        171,
+        741
+      ],
+      [
+        751,
+        201,
+        710
+      ],
+      [
+        833,
+        290,
+        625
+      ],
+      [
+        908,
+        335,
+        570
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-227500",
+      "title": "耀州窑青釉盘口瓶",
+      "titleZh": "耀州窑青釉盘口瓶",
+      "period": "宋",
+      "periodZh": "宋",
+      "dateLabel": "宋",
+      "culture": "China",
+      "medium": "青釉瓷",
+      "mediumZh": "青釉瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "新00082246",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/227500.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/24703[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：徐巍",
+      "shape": "圆腹",
+      "jingdezhen": false
+    }
+  },
+  {
+    "width": 322,
+    "height": 400,
+    "rows": [
+      [
+        83,
+        140,
+        185
+      ],
+      [
+        120,
+        142,
+        184
+      ],
+      [
+        161,
+        145,
+        188
+      ],
+      [
+        200,
+        133,
+        198
+      ],
+      [
+        229,
+        118,
+        216
+      ],
+      [
+        261,
+        101,
+        236
+      ],
+      [
+        295,
+        92,
+        243
+      ],
+      [
+        315,
+        94,
+        240
+      ],
+      [
+        329,
+        105,
+        229
+      ],
+      [
+        340,
+        116,
+        218
+      ],
+      [
+        345,
+        121,
+        214
+      ],
+      [
+        352,
+        125,
+        209
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-226890",
+      "title": "哥窑灰青釉胆式瓶",
+      "titleZh": "哥窑灰青釉胆式瓶",
+      "period": "宋",
+      "periodZh": "宋",
+      "dateLabel": "宋",
+      "culture": "China",
+      "medium": "灰青釉瓷",
+      "mediumZh": "灰青釉瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "故00145395",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/226890.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/4314.jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：徐巍",
+      "shape": "梨形",
+      "jingdezhen": false
+    }
+  },
+  {
+    "width": 795,
+    "height": 1024,
+    "rows": [
+      [
+        191,
+        293,
+        495
+      ],
+      [
+        218,
+        304,
+        495
+      ],
+      [
+        242,
+        304,
+        481
+      ],
+      [
+        410,
+        310,
+        485
+      ],
+      [
+        543,
+        297,
+        505
+      ],
+      [
+        608,
+        235,
+        570
+      ],
+      [
+        666,
+        198,
+        607
+      ],
+      [
+        734,
+        188,
+        618
+      ],
+      [
+        795,
+        198,
+        590
+      ],
+      [
+        850,
+        252,
+        549
+      ],
+      [
+        874,
+        256,
+        553
+      ],
+      [
+        898,
+        256,
+        553
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-226843",
+      "title": "官窑粉青釉弦纹瓶",
+      "titleZh": "官窑粉青釉弦纹瓶",
+      "period": "宋",
+      "periodZh": "宋",
+      "dateLabel": "宋",
+      "culture": "China",
+      "medium": "粉青釉瓷",
+      "mediumZh": "粉青釉瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "故00145394",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/226843.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/91[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：陈润民",
+      "shape": "长颈",
+      "jingdezhen": false
+    }
+  },
+  {
+    "width": 323,
+    "height": 400,
+    "rows": [
+      [
+        72,
+        120,
+        210
+      ],
+      [
+        83,
+        113,
+        208
+      ],
+      [
+        95,
+        141,
+        188
+      ],
+      [
+        159,
+        141,
+        188
+      ],
+      [
+        219,
+        139,
+        194
+      ],
+      [
+        255,
+        129,
+        203
+      ],
+      [
+        280,
+        104,
+        228
+      ],
+      [
+        301,
+        95,
+        239
+      ],
+      [
+        321,
+        96,
+        238
+      ],
+      [
+        335,
+        104,
+        224
+      ],
+      [
+        343,
+        111,
+        220
+      ],
+      [
+        351,
+        113,
+        222
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-226794",
+      "title": "龙泉窑青釉弦纹瓶",
+      "titleZh": "龙泉窑青釉弦纹瓶",
+      "period": "宋",
+      "periodZh": "宋",
+      "dateLabel": "宋",
+      "culture": "China",
+      "medium": "粉青釉瓷",
+      "mediumZh": "粉青釉瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "新00109041",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/226794.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/101.jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：王健华",
+      "shape": "长颈",
+      "jingdezhen": false
+    }
+  },
+  {
+    "width": 820,
+    "height": 1024,
+    "rows": [
+      [
+        253,
+        297,
+        519
+      ],
+      [
+        276,
+        335,
+        482
+      ],
+      [
+        331,
+        338,
+        485
+      ],
+      [
+        358,
+        260,
+        564
+      ],
+      [
+        403,
+        205,
+        622
+      ],
+      [
+        457,
+        171,
+        653
+      ],
+      [
+        529,
+        150,
+        666
+      ],
+      [
+        614,
+        161,
+        659
+      ],
+      [
+        700,
+        198,
+        622
+      ],
+      [
+        785,
+        260,
+        564
+      ],
+      [
+        836,
+        284,
+        543
+      ],
+      [
+        874,
+        290,
+        540
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-226705",
+      "title": "耀州窑青釉刻花瓶",
+      "titleZh": "耀州窑青釉刻花瓶",
+      "period": "北宋",
+      "periodZh": "北宋",
+      "dateLabel": "北宋",
+      "culture": "China",
+      "medium": "青釉瓷",
+      "mediumZh": "青釉瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "新00143910",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/226705.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/105[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：郑宏",
+      "shape": "高肩",
+      "jingdezhen": false
+    }
+  },
+  {
+    "width": 858,
+    "height": 1024,
+    "rows": [
+      [
+        246,
+        352,
+        479
+      ],
+      [
+        297,
+        318,
+        516
+      ],
+      [
+        352,
+        273,
+        554
+      ],
+      [
+        413,
+        267,
+        561
+      ],
+      [
+        461,
+        284,
+        544
+      ],
+      [
+        515,
+        335,
+        489
+      ],
+      [
+        556,
+        273,
+        550
+      ],
+      [
+        618,
+        232,
+        588
+      ],
+      [
+        689,
+        222,
+        602
+      ],
+      [
+        751,
+        239,
+        581
+      ],
+      [
+        819,
+        287,
+        537
+      ],
+      [
+        850,
+        304,
+        509
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-227965",
+      "title": "钧窑天蓝釉葫芦瓶",
+      "titleZh": "钧窑天蓝釉葫芦瓶",
+      "period": "金至元",
+      "periodZh": "金至元",
+      "dateLabel": "金至元",
+      "culture": "China",
+      "medium": "天蓝釉瓷",
+      "mediumZh": "天蓝釉瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "故00143209",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/227965.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/60108[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：陈润民",
+      "shape": "葫芦",
+      "jingdezhen": false
+    }
+  },
+  {
+    "width": 799,
+    "height": 1024,
+    "rows": [
+      [
+        314,
+        321,
+        464
+      ],
+      [
+        335,
+        352,
+        458
+      ],
+      [
+        399,
+        324,
+        481
+      ],
+      [
+        430,
+        266,
+        550
+      ],
+      [
+        481,
+        222,
+        587
+      ],
+      [
+        536,
+        219,
+        591
+      ],
+      [
+        614,
+        236,
+        577
+      ],
+      [
+        686,
+        263,
+        553
+      ],
+      [
+        748,
+        287,
+        536
+      ],
+      [
+        795,
+        300,
+        526
+      ],
+      [
+        829,
+        307,
+        519
+      ],
+      [
+        857,
+        307,
+        516
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-226944",
+      "title": "吉州窑黑釉剔花梅瓶",
+      "titleZh": "吉州窑黑釉剔花梅瓶",
+      "period": "宋",
+      "periodZh": "宋",
+      "dateLabel": "宋",
+      "culture": "China",
+      "medium": "黑釉瓷",
+      "mediumZh": "黑釉瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "新00018366",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/226944.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/8652[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：冯小琦",
+      "shape": "高肩",
+      "jingdezhen": false
+    }
+  },
+  {
+    "width": 683,
+    "height": 1024,
+    "rows": [
+      [
+        338,
+        270,
+        420
+      ],
+      [
+        365,
+        301,
+        396
+      ],
+      [
+        416,
+        311,
+        386
+      ],
+      [
+        529,
+        311,
+        393
+      ],
+      [
+        556,
+        290,
+        413
+      ],
+      [
+        604,
+        256,
+        447
+      ],
+      [
+        666,
+        232,
+        471
+      ],
+      [
+        724,
+        229,
+        478
+      ],
+      [
+        758,
+        239,
+        468
+      ],
+      [
+        795,
+        260,
+        451
+      ],
+      [
+        812,
+        239,
+        475
+      ],
+      [
+        833,
+        232,
+        468
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-227962",
+      "title": "钧窑天蓝釉玉壶春瓶",
+      "titleZh": "钧窑天蓝釉玉壶春瓶",
+      "period": "金",
+      "periodZh": "金",
+      "dateLabel": "金",
+      "culture": "China",
+      "medium": "天蓝釉瓷",
+      "mediumZh": "天蓝釉瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "故00143215",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/227962.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/60104[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：李卫东",
+      "shape": "梨形",
+      "jingdezhen": false
+    }
+  },
+  {
+    "width": 788,
+    "height": 1024,
+    "rows": [
+      [
+        201,
+        355,
+        437
+      ],
+      [
+        222,
+        358,
+        426
+      ],
+      [
+        253,
+        310,
+        481
+      ],
+      [
+        287,
+        273,
+        508
+      ],
+      [
+        345,
+        252,
+        532
+      ],
+      [
+        430,
+        239,
+        549
+      ],
+      [
+        515,
+        242,
+        539
+      ],
+      [
+        611,
+        256,
+        519
+      ],
+      [
+        693,
+        287,
+        505
+      ],
+      [
+        785,
+        297,
+        495
+      ],
+      [
+        853,
+        314,
+        481
+      ],
+      [
+        925,
+        321,
+        471
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-226833",
+      "title": "磁州窑白地黑花梅瓶",
+      "titleZh": "磁州窑白地黑花梅瓶",
+      "period": "金",
+      "periodZh": "金",
+      "dateLabel": "金",
+      "culture": "China",
+      "medium": "白地黑花瓷",
+      "mediumZh": "白地黑花瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "新00058491",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/226833.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/2369[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：陈润民",
+      "shape": "高肩",
+      "jingdezhen": false
+    }
+  },
+  {
+    "width": 1024,
+    "height": 768,
+    "rows": [
+      [
+        46,
+        402,
+        589
+      ],
+      [
+        72,
+        430,
+        558
+      ],
+      [
+        128,
+        445,
+        545
+      ],
+      [
+        205,
+        451,
+        540
+      ],
+      [
+        266,
+        438,
+        556
+      ],
+      [
+        312,
+        412,
+        596
+      ],
+      [
+        374,
+        366,
+        645
+      ],
+      [
+        445,
+        330,
+        671
+      ],
+      [
+        509,
+        315,
+        686
+      ],
+      [
+        576,
+        320,
+        678
+      ],
+      [
+        614,
+        351,
+        635
+      ],
+      [
+        660,
+        399,
+        604
+      ],
+      [
+        686,
+        402,
+        602
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-227168",
+      "title": "玉溪窑青花玉壶春瓶",
+      "titleZh": "玉溪窑青花玉壶春瓶",
+      "period": "元",
+      "periodZh": "元",
+      "dateLabel": "元",
+      "culture": "China",
+      "medium": "青花瓷",
+      "mediumZh": "青花瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "标00006889",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/227168.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/16925[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：刘伟",
+      "shape": "梨形",
+      "jingdezhen": false
+    }
+  },
+  {
+    "width": 1024,
+    "height": 768,
+    "rows": [
+      [
+        110,
+        463,
+        568
+      ],
+      [
+        164,
+        461,
+        561
+      ],
+      [
+        246,
+        468,
+        558
+      ],
+      [
+        323,
+        461,
+        573
+      ],
+      [
+        374,
+        445,
+        591
+      ],
+      [
+        435,
+        422,
+        620
+      ],
+      [
+        486,
+        404,
+        637
+      ],
+      [
+        538,
+        397,
+        648
+      ],
+      [
+        581,
+        402,
+        643
+      ],
+      [
+        627,
+        415,
+        632
+      ],
+      [
+        658,
+        430,
+        589
+      ],
+      [
+        681,
+        448,
+        602
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-227343",
+      "title": "德化窑白釉暗花胆式瓶",
+      "titleZh": "德化窑白釉暗花胆式瓶",
+      "period": "清",
+      "periodZh": "清",
+      "dateLabel": "清",
+      "culture": "China",
+      "medium": "白釉瓷",
+      "mediumZh": "白釉瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "新00088318",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/227343.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/24188[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：赵聪月",
+      "shape": "长颈",
+      "jingdezhen": false
+    }
+  },
+  {
+    "width": 801,
+    "height": 1024,
+    "rows": [
+      [
+        232,
+        354,
+        440
+      ],
+      [
+        270,
+        375,
+        423
+      ],
+      [
+        287,
+        290,
+        511
+      ],
+      [
+        324,
+        249,
+        549
+      ],
+      [
+        375,
+        228,
+        569
+      ],
+      [
+        444,
+        225,
+        569
+      ],
+      [
+        529,
+        235,
+        559
+      ],
+      [
+        618,
+        259,
+        532
+      ],
+      [
+        717,
+        293,
+        508
+      ],
+      [
+        778,
+        307,
+        487
+      ],
+      [
+        843,
+        337,
+        481
+      ],
+      [
+        908,
+        341,
+        470
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-226728",
+      "title": "定窑白釉刻花花卉纹梅瓶",
+      "titleZh": "定窑白釉刻花花卉纹梅瓶",
+      "period": "宋",
+      "periodZh": "宋",
+      "dateLabel": "宋",
+      "culture": "China",
+      "medium": "白釉瓷",
+      "mediumZh": "白釉瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "新00059774",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/226728.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/97[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：陈润民",
+      "shape": "高肩",
+      "jingdezhen": false
+    }
+  },
+  {
+    "width": 267,
+    "height": 400,
+    "rows": [
+      [
+        116,
+        125,
+        147
+      ],
+      [
+        124,
+        125,
+        146
+      ],
+      [
+        132,
+        111,
+        160
+      ],
+      [
+        147,
+        88,
+        184
+      ],
+      [
+        165,
+        83,
+        188
+      ],
+      [
+        187,
+        83,
+        190
+      ],
+      [
+        213,
+        85,
+        187
+      ],
+      [
+        241,
+        91,
+        183
+      ],
+      [
+        267,
+        96,
+        178
+      ],
+      [
+        292,
+        104,
+        171
+      ],
+      [
+        313,
+        109,
+        164
+      ],
+      [
+        335,
+        108,
+        163
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-228036",
+      "title": "定窑白釉刻花荷莲纹梅瓶",
+      "titleZh": "定窑白釉刻花荷莲纹梅瓶",
+      "period": "北宋",
+      "periodZh": "北宋",
+      "dateLabel": "北宋",
+      "culture": "China",
+      "medium": "白釉瓷",
+      "mediumZh": "白釉瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "故00145465",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/228036.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/58286.jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：孙悦",
+      "shape": "高肩",
+      "jingdezhen": false
+    }
+  },
+  {
+    "width": 1024,
+    "height": 768,
+    "rows": [
+      [
+        61,
+        451,
+        589
+      ],
+      [
+        100,
+        479,
+        548
+      ],
+      [
+        141,
+        484,
+        545
+      ],
+      [
+        205,
+        479,
+        545
+      ],
+      [
+        238,
+        468,
+        553
+      ],
+      [
+        276,
+        422,
+        599
+      ],
+      [
+        333,
+        407,
+        617
+      ],
+      [
+        415,
+        399,
+        625
+      ],
+      [
+        497,
+        399,
+        620
+      ],
+      [
+        576,
+        425,
+        612
+      ],
+      [
+        648,
+        430,
+        594
+      ],
+      [
+        709,
+        443,
+        573
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-227327",
+      "title": "醴陵窑釉下五彩花鸟纹瓶",
+      "titleZh": "醴陵窑釉下五彩花鸟纹瓶",
+      "period": "清宣统三年（1911年）",
+      "periodZh": "清宣统三年（1911年）",
+      "dateLabel": "清宣统三年（1911年）",
+      "culture": "China",
+      "medium": "釉下五彩瓷",
+      "mediumZh": "釉下五彩瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "新00056599",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/227327.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/24184[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：赵聪月",
+      "shape": "长颈",
+      "jingdezhen": false
+    }
+  },
+  {
+    "width": 773,
+    "height": 1024,
+    "rows": [
+      [
+        154,
+        332,
+        448
+      ],
+      [
+        177,
+        349,
+        434
+      ],
+      [
+        208,
+        322,
+        469
+      ],
+      [
+        246,
+        263,
+        523
+      ],
+      [
+        331,
+        239,
+        544
+      ],
+      [
+        420,
+        239,
+        554
+      ],
+      [
+        536,
+        250,
+        534
+      ],
+      [
+        614,
+        263,
+        516
+      ],
+      [
+        737,
+        291,
+        503
+      ],
+      [
+        802,
+        298,
+        496
+      ],
+      [
+        867,
+        304,
+        482
+      ],
+      [
+        922,
+        308,
+        482
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-227567",
+      "title": "磁州窑白地黑花花卉纹梅瓶",
+      "titleZh": "磁州窑白地黑花花卉纹梅瓶",
+      "period": "宋",
+      "periodZh": "宋",
+      "dateLabel": "宋",
+      "culture": "China",
+      "medium": "白地黑花瓷",
+      "mediumZh": "白地黑花瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "新00105261",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/227567.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/24723[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：郭玉昆",
+      "shape": "高肩",
+      "jingdezhen": false
+    }
+  },
+  {
+    "width": 793,
+    "height": 1024,
+    "rows": [
+      [
+        212,
+        284,
+        543
+      ],
+      [
+        242,
+        287,
+        526
+      ],
+      [
+        294,
+        345,
+        468
+      ],
+      [
+        355,
+        345,
+        472
+      ],
+      [
+        396,
+        260,
+        554
+      ],
+      [
+        454,
+        215,
+        595
+      ],
+      [
+        526,
+        212,
+        605
+      ],
+      [
+        597,
+        209,
+        602
+      ],
+      [
+        672,
+        226,
+        584
+      ],
+      [
+        768,
+        250,
+        554
+      ],
+      [
+        853,
+        284,
+        520
+      ],
+      [
+        894,
+        294,
+        509
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-227524",
+      "title": "岳州窑青釉划花莲瓣纹盘口瓶",
+      "titleZh": "岳州窑青釉划花莲瓣纹盘口瓶",
+      "period": "五代",
+      "periodZh": "五代",
+      "dateLabel": "五代",
+      "culture": "China",
+      "medium": "青釉瓷",
+      "mediumZh": "青釉瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "新00179252",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/227524.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/24861[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：刘伟",
+      "shape": "鼓腹",
+      "jingdezhen": false
+    }
+  },
+  {
+    "width": 810,
+    "height": 1024,
+    "rows": [
+      [
+        246,
+        325,
+        472
+      ],
+      [
+        270,
+        345,
+        458
+      ],
+      [
+        290,
+        304,
+        492
+      ],
+      [
+        352,
+        253,
+        543
+      ],
+      [
+        437,
+        219,
+        574
+      ],
+      [
+        512,
+        212,
+        588
+      ],
+      [
+        597,
+        226,
+        584
+      ],
+      [
+        683,
+        232,
+        574
+      ],
+      [
+        765,
+        270,
+        543
+      ],
+      [
+        840,
+        287,
+        516
+      ],
+      [
+        881,
+        287,
+        502
+      ],
+      [
+        905,
+        311,
+        496
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-226804",
+      "title": "登封窑白釉珍珠地划花双虎纹瓶",
+      "titleZh": "登封窑白釉珍珠地划花双虎纹瓶",
+      "period": "宋",
+      "periodZh": "宋",
+      "dateLabel": "宋",
+      "culture": "China",
+      "medium": "白釉瓷",
+      "mediumZh": "白釉瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "新00142903",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/226804.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/106[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：董健丽",
+      "shape": "鼓腹",
+      "jingdezhen": false
+    }
+  },
+  {
+    "width": 842,
+    "height": 1024,
+    "rows": [
+      [
+        150,
+        307,
+        494
+      ],
+      [
+        171,
+        361,
+        457
+      ],
+      [
+        307,
+        358,
+        457
+      ],
+      [
+        512,
+        358,
+        470
+      ],
+      [
+        543,
+        286,
+        552
+      ],
+      [
+        597,
+        235,
+        597
+      ],
+      [
+        655,
+        218,
+        607
+      ],
+      [
+        724,
+        222,
+        610
+      ],
+      [
+        785,
+        242,
+        590
+      ],
+      [
+        847,
+        307,
+        511
+      ],
+      [
+        877,
+        331,
+        518
+      ],
+      [
+        915,
+        307,
+        539
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-226718",
+      "title": "定窑白釉刻花螭龙穿花纹直颈瓶",
+      "titleZh": "定窑白釉刻花螭龙穿花纹直颈瓶",
+      "period": "宋",
+      "periodZh": "宋",
+      "dateLabel": "宋",
+      "culture": "China",
+      "medium": "白釉瓷",
+      "mediumZh": "白釉瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "故00145464",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/226718.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/2297[1024].jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站 · 撰稿人：郑宏",
+      "shape": "长颈",
+      "jingdezhen": false
+    }
+  },
+  {
+    "width": 3410,
+    "height": 5115,
+    "rows": [
+      [
+        1586,
+        1262,
+        2165
+      ],
+      [
+        1773,
+        1466,
+        1995
+      ],
+      [
+        1961,
+        1500,
+        1944
+      ],
+      [
+        2387,
+        1483,
+        1961
+      ],
+      [
+        2677,
+        1347,
+        2080
+      ],
+      [
+        3018,
+        1108,
+        2302
+      ],
+      [
+        3410,
+        887,
+        2523
+      ],
+      [
+        3768,
+        818,
+        2609
+      ],
+      [
+        4041,
+        904,
+        2558
+      ],
+      [
+        4245,
+        1074,
+        2387
+      ],
+      [
+        4433,
+        1142,
+        2251
+      ],
+      [
+        4586,
+        1176,
+        2216
+      ]
+    ],
+    "method": "assisted",
+    "record": {
+      "id": "dpm-259973",
+      "title": "龙泉窑青釉刻花牡丹纹玉壶春瓶",
+      "titleZh": "龙泉窑青釉刻花牡丹纹玉壶春瓶",
+      "period": "元",
+      "periodZh": "元",
+      "dateLabel": "元",
+      "culture": "China",
+      "medium": "青釉瓷",
+      "mediumZh": "青釉瓷",
+      "museum": "故宫博物院（北京）",
+      "objectNumber": "故00145040",
+      "sourceUrl": "https://www.dpm.org.cn/collection/ceramic/259973.html",
+      "imagePath": "",
+      "imageSourceUrl": "https://ggzlimg.dpm.org.cn/app/gugong/2023/0506/2EqGO5hQX3KCIqKE8oECOttoHYNU7NR0yKgXiZjA.jpg",
+      "license": "outline",
+      "creditLine": "故宫博物院网站",
+      "shape": "梨形",
+      "jingdezhen": false
+    }
+  }
+]

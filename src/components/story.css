@@ -1,0 +1,31 @@
+.artifact-story {
+  border-block: 1px solid var(--line);
+  margin-block: 14px;
+  padding-block: 12px;
+}
+.artifact-story p {
+  margin: 0;
+  color: #33352c;
+  font-size: 15px;
+  line-height: 1.85;
+  text-wrap: pretty;
+}
+.artifact-story p + p { margin-top: 8px }
+.artifact-story b {
+  margin-right: .8em;
+  color: var(--red);
+  letter-spacing: .1em;
+  font-weight: 500;
+}
+.artifact-story .story-note { font-size: 13px; color: var(--muted) }
+.result .comparison article { padding-inline: 3% 0 }
+.result .comparison .credit { margin: 0; font-size: 13px }
+@media (min-width:1181px) {
+  .result .comparison figure { display: flex; flex-direction: column }
+  .result .comparison :is(.photo,.original) { flex: 1 0 auto; min-height: 360px }
+  .result .comparison .photo { grid-template-rows: minmax(0,1fr) }
+}
+@media (max-width:1180px) {
+  .result .comparison article { padding: 0 }
+  .result .others { grid-row: 1 }
+}

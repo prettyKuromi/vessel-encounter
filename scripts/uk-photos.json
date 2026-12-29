@@ -1,0 +1,719 @@
+{
+  "bm-b613": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/6_6/4268fe65_b2ff_4c8f_9129_a3bc006813a3/preview_00389067_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/6_6/4268fe65_b2ff_4c8f_9129_a3bc006813a3/large_00389067_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-B-613",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "diameter": 22.0,
+      "height": 63.6
+    }
+  },
+  "bm-b614": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/8_15/f834d06f_7313_48ab_80ce_a3be010046b2/preview_00440946_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/8_15/f834d06f_7313_48ab_80ce_a3be010046b2/large_00440946_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-B-614",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "diameter": 19.6,
+      "height": 63.8
+    },
+    "photoNote": "两瓶合影。与 B613 单瓶图比对龙纹后，选取画面右瓶测绘。"
+  },
+  "bm-b661": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/8_15/4dbe1aa7_0137_4fa0_b4cc_a3be00fec7b9/preview_00440489_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/8_15/4dbe1aa7_0137_4fa0_b4cc_a3be00fec7b9/large_00440489_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-B-661",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "diameter": 29.5,
+      "height": 33.0
+    }
+  },
+  "bm-a562": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/8_15/ce9ee490_9601_4943_aecf_a3be00fa89ba/preview_00439121_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/8_15/ce9ee490_9601_4943_aecf_a3be00fa89ba/large_00439121_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-A-562",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "diameter": 15.7,
+      "height": 1.5
+    }
+  },
+  "bm-a696": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/8_15/1a19c0bb_694f_4af3_bdbf_a3be00fe35a3/preview_00440242_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/8_15/1a19c0bb_694f_4af3_bdbf_a3be00fe35a3/large_00440242_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-A-696",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "height": 32.5,
+      "width": 25.2,
+      "depth": 20.5
+    }
+  },
+  "bm-593": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/5_21/8c7992b1_12a6_4721_8bd3_a3bb01649b27/preview_00380016_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/5_21/8c7992b1_12a6_4721_8bd3_a3bb01649b27/large_00380016_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-593",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "diameter": 14.4,
+      "height": 3.8
+    },
+    "photoNote": "馆图展示器底。"
+  },
+  "bm-a614": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/8_15/d5b43f3b_4b16_4f32_8092_a3be0106e8a4/preview_00442839_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/8_15/d5b43f3b_4b16_4f32_8092_a3be0106e8a4/large_00442839_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-A-612",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "height": 30.8,
+      "width": 25.4,
+      "depth": 15.0
+    }
+  },
+  "bm-601": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/8_15/2700d00f_2b63_4ad7_bd13_a3be0106fdd4/preview_00442845_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/8_15/2700d00f_2b63_4ad7_bd13_a3be0106fdd4/large_00442845_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-601",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "height": 34.0
+    }
+  },
+  "bm-a610": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/5_22/4085962c_3f87_4d58_b7ca_a3bb017a2d71/preview_00387100_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/5_22/4085962c_3f87_4d58_b7ca_a3bb017a2d71/large_00387100_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-A-610",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "diameter": 17.7,
+      "height": 28.5
+    }
+  },
+  "bm-a639": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/5_22/00112839_3fca_41ec_abf5_a3bb017a21ab/preview_00387143_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/5_22/00112839_3fca_41ec_abf5_a3bb017a21ab/large_00387143_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-A-639",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "diameter": 20.0,
+      "height": 31.4
+    }
+  },
+  "bm-a664": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/5_22/1fded030_eeb6_4c9d_85bf_a3bb017ad0b2/preview_00387193_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/5_22/1fded030_eeb6_4c9d_85bf_a3bb017ad0b2/large_00387193_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-A-664",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "diameter": 44.4,
+      "height": 8.0
+    }
+  },
+  "bm-a629": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/8_15/3c742852_8ff0_45e8_a17b_a3be00fa9032/preview_00439084_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/8_15/3c742852_8ff0_45e8_a17b_a3be00fa9032/large_00439084_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-A-629",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "height": 7.2,
+      "width": 32.0,
+      "depth": 7.8
+    },
+    "photoNote": "扁长文具盒，仅比较宽高比例。"
+  },
+  "bm-b696": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/8_15/785d5991_19b8_44d6_b066_a3be00fa8957/preview_00439081_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/8_15/785d5991_19b8_44d6_b066_a3be00fa8957/large_00439081_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-B-696",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "height": 24.2,
+      "width": 19.8,
+      "depth": 10.2
+    }
+  },
+  "bm-a425": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/5_22/c6cb61ca_0583_49f0_875b_a3bb017518c0/preview_00385402_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/5_22/c6cb61ca_0583_49f0_875b_a3bb017518c0/large_00385402_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-A-425",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "height": 20.1,
+      "width": 19.9,
+      "depth": 13.7
+    }
+  },
+  "bm-544": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/9_15/d948f484_783e_4abd_9849_a3bf01059527/preview_00525191_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/9_15/d948f484_783e_4abd_9849_a3bf01059527/large_00525191_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-544",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "diameter": 20.7,
+      "height": 4.5
+    }
+  },
+  "bm-a427": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/5_22/aba737c9_1252_4e96_bdc9_a3bb0174b5ec/preview_00385404_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/5_22/aba737c9_1252_4e96_bdc9_a3bb0174b5ec/large_00385404_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-A-427",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "height": 12.4,
+      "width": 12.0,
+      "depth": 8.5
+    }
+  },
+  "bm-a636": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/5_22/d80fa968_e128_4812_b47e_a3bb017a19f9/preview_00387139_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/5_22/d80fa968_e128_4812_b47e_a3bb017a19f9/large_00387139_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-A-636",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "diameter": 9.8,
+      "height": 10.3
+    }
+  },
+  "bm-688": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/5_22/5310cec3_82ba_4c32_8b28_a3bb016c095a/preview_00382363_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/5_22/5310cec3_82ba_4c32_8b28_a3bb016c095a/large_00382363_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-688",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "height": 14.2
+    }
+  },
+  "bm-b679": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/6_6/a05cd506_1e88_48b9_9c6d_a3bc0069a052/preview_00389589_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/6_6/a05cd506_1e88_48b9_9c6d_a3bc0069a052/large_00389589_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-B-679",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "diameter": 17.8,
+      "height": 4.0
+    }
+  },
+  "bm-a626": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/9_16/81556e09_4e3c_4a22_a86c_a3bf01088e38/preview_00526027_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/9_16/81556e09_4e3c_4a22_a86c_a3bf01088e38/large_00526027_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-A-626",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "diameter": 15.2,
+      "height": 10.5
+    }
+  },
+  "bm-a635": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/5_22/c5581d16_8122_457b_a205_a3bb017a1619/preview_00387137_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/5_22/c5581d16_8122_457b_a205_a3bb017a1619/large_00387137_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-A-635",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "diameter": 10.1,
+      "height": 9.0
+    }
+  },
+  "bm-b668": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/6_6/3e9b719a_53dc_4d73_b23c_a3bc0069c70f/preview_00389558_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/6_6/3e9b719a_53dc_4d73_b23c_a3bc0069c70f/large_00389558_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-B-668",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "diameter": 19.6,
+      "height": 9.7
+    }
+  },
+  "bm-a755": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/8_15/84d2eef5_bde5_4f22_b5b7_a3be01004991/preview_00440847_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/8_15/84d2eef5_bde5_4f22_b5b7_a3be01004991/large_00440847_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-A-755",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "diameter": 29.5,
+      "height": 5.5
+    }
+  },
+  "bm-683": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/5_22/1c6ab5df_bf96_4116_9204_a3bb016bddc0/preview_00382346_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/5_22/1c6ab5df_bf96_4116_9204_a3bb016bddc0/large_00382346_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-683",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "diameter": 21.9,
+      "height": 18.8
+    }
+  },
+  "bm-550": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/8_15/d7496403_47d7_46b8_aa1d_a3be00fa6d19/preview_00439068_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/8_15/d7496403_47d7_46b8_aa1d_a3be00fa6d19/large_00439068_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-550",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "diameter": 18.0,
+      "height": 3.4
+    }
+  },
+  "bm-a501": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/5_22/84abbf5b_02c6_4899_8ddc_a3bb017795a6/preview_00386133_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/5_22/84abbf5b_02c6_4899_8ddc_a3bb017795a6/large_00386133_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-A-501",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "diameter": 20.3,
+      "height": 4.3
+    }
+  },
+  "bm-a748": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/8_15/67398ac9_5cc5_4a8b_86e2_a3be01068ed8/preview_00442808_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/8_15/67398ac9_5cc5_4a8b_86e2_a3be01068ed8/large_00442808_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-A-748",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "diameter": 8.3,
+      "height": 3.8
+    }
+  },
+  "bm-a779": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/6_6/228e1fe0_e5bd_4c20_b801_a3bc00649944/preview_00388003_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/6_6/228e1fe0_e5bd_4c20_b801_a3bc00649944/large_00388003_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-A-779",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "diameter": 8.0,
+      "height": 6.8
+    }
+  },
+  "bm-a784": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/5_22/fbd3f415_f2ee_4165_90d4_a3bb016de1de/preview_00382981_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/5_22/fbd3f415_f2ee_4165_90d4_a3bb016de1de/large_00382981_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-784",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "height": 9.9
+    }
+  },
+  "bm-a780": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/6_6/e1a4e890_9c79_447a_b5d4_a3bc00649e13/preview_00388006_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/6_6/e1a4e890_9c79_447a_b5d4_a3bc00649e13/large_00388006_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-A-780",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "diameter": 8.4,
+      "height": 2.3
+    },
+    "photoNote": "馆图展示外壁与底款。"
+  },
+  "bm-a57": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/9_16/eea3836c_ad13_4329_8f73_a3bf010890ff/preview_00526028_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/9_16/eea3836c_ad13_4329_8f73_a3bf010890ff/large_00526028_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-A-57",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "diameter": 8.1,
+      "height": 5.5
+    }
+  },
+  "bm-767": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/5_22/5b96e1e7_adc8_438e_9314_a3bb016d6c36/preview_00382874_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/5_22/5b96e1e7_adc8_438e_9314_a3bb016d6c36/large_00382874_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-767",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "diameter": 7.0,
+      "height": 2.9
+    }
+  },
+  "bm-a797": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/8_15/d464225f_a8b6_4ea7_bba5_a3be0102dac7/preview_00441599_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/8_15/d464225f_a8b6_4ea7_bba5_a3be0102dac7/large_00441599_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-797",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "height": 9.1
+    }
+  },
+  "bm-a644": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/8_15/2eee48d1_9f95_472b_9003_a3be0106a0f6/preview_00442815_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/8_15/2eee48d1_9f95_472b_9003_a3be0106a0f6/large_00442815_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-A-644",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "diameter": 15.3,
+      "height": 7.2
+    }
+  },
+  "bm-a640": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/5_22/af3b7542_a31b_412c_80bf_a3bb017a23b3/preview_00387144_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/5_22/af3b7542_a31b_412c_80bf_a3bb017a23b3/large_00387144_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-A-640",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "diameter": 21.2,
+      "height": 9.2
+    }
+  },
+  "bm-a641": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/5_22/27bae42e_38fd_4b61_ba85_a3bb017a2793/preview_00387146_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/5_22/27bae42e_38fd_4b61_ba85_a3bb017a2793/large_00387146_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-A-641",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "diameter": 21.5,
+      "height": 4.5
+    }
+  },
+  "bm-b686": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/6_6/2e28c308_ac03_41bb_a0ad_a3bc0069d624/preview_00389614_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/6_6/2e28c308_ac03_41bb_a0ad_a3bc0069d624/large_00389614_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-B-686",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "diameter": 15.6,
+      "height": 3.5
+    }
+  },
+  "bm-a643": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/5_22/7a202bc9_c2c6_4321_9d47_a3bb017a2ebe/preview_00387150_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/5_22/7a202bc9_c2c6_4321_9d47_a3bb017a2ebe/large_00387150_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-A-643",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "height": 11.5,
+      "width": 22.5
+    },
+    "photoNote": "五峰笔架，仅比较最大宽度与高度的比例。"
+  },
+  "bm-b617": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/8_15/0c0264bc_1d01_49e4_aa5d_a3be00fe2a65/preview_00440237_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/8_15/0c0264bc_1d01_49e4_aa5d_a3be00fe2a65/large_00440237_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-B-617",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "height": 29.2,
+      "width": 24.6
+    }
+  },
+  "bm-b697": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/5_22/cfae6ec0_d9f3_44c8_8e4c_a3bb016c5d52/preview_00382406_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/5_22/cfae6ec0_d9f3_44c8_8e4c_a3bb016c5d52/large_00382406_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-697",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "diameter": 31.4,
+      "height": 5.4
+    }
+  },
+  "bm-b611": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/6_6/3063ab3a_6b11_400f_99fd_a3bc0067f06d/preview_00389053_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/6_6/3063ab3a_6b11_400f_99fd_a3bc0067f06d/large_00389053_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-B-611",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "height": 8.8,
+      "width": 30.8,
+      "depth": 21.7
+    },
+    "photoNote": "长方形盖盒，仅比较宽高比例。"
+  },
+  "bm-780": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/5_22/3767b635_721c_434e_9893_a3bb016db24d/preview_00382958_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/5_22/3767b635_721c_434e_9893_a3bb016db24d/large_00382958_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-780",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "diameter": 13.6,
+      "height": 2.7
+    }
+  },
+  "bm-755": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/5_22/03e0c936_89d3_48ea_a592_a3bb016d3992/preview_00382807_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/5_22/03e0c936_89d3_48ea_a592_a3bb016d3992/large_00382807_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-755",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "diameter": 29.3,
+      "height": 4.8
+    }
+  },
+  "bm-795": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/8_15/c1db5605_ee8e_4b73_9236_a3be0100aeb3/preview_00440987_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/8_15/c1db5605_ee8e_4b73_9236_a3be0100aeb3/large_00440987_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-795",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "height": 17.3
+    }
+  },
+  "bm-653": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/5_22/9af4b14b_40f6_45ac_b0bf_a3bb016baeb7/preview_00382221_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/5_22/9af4b14b_40f6_45ac_b0bf_a3bb016baeb7/large_00382221_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-653",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "diameter": 35.8,
+      "height": 8.8
+    }
+  },
+  "bm-c644": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/8_15/43cf8e3d_bdc3_4f3b_88c2_a3be00fe3b3b/preview_00440244_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/8_15/43cf8e3d_bdc3_4f3b_88c2_a3be00fe3b3b/large_00440244_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-C-644",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "diameter": 17.0,
+      "height": 42.1
+    }
+  },
+  "bm-579": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/5_21/4167b80b_7518_492b_bae2_a3bb01646349/preview_00379834_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/5_21/4167b80b_7518_492b_bae2_a3bb01646349/large_00379834_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-579",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "height": 21.0
+    }
+  },
+  "bm-815": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/10_23/0ce7f79c_c826_47c1_a163_a3c001898b52/preview_00576009_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/10_23/0ce7f79c_c826_47c1_a163_a3c001898b52/large_00576009_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-815",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "diameter": 6.5,
+      "height": 5.0
+    },
+    "photoNote": "整套十二杯合影。尺寸为单杯数据，轮廓取前排左起第二只。"
+  },
+  "bm-818": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/10_23/a7cc8a84_fe13_4e86_9ace_a3c0018992fb/preview_00576014_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/10_23/a7cc8a84_fe13_4e86_9ace_a3c0018992fb/large_00576014_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-818",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "diameter": 28.6,
+      "height": 5.5
+    }
+  },
+  "bm-a386": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/6_6/d0132783_350e_4d50_aa0d_a3bc00650c25/preview_00388161_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/6_6/d0132783_350e_4d50_aa0d_a3bc00650c25/large_00388161_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-A-836",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "diameter": 25.3,
+      "height": 2.5
+    }
+  },
+  "bm-a812": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/8_15/6a43d32d_8f09_4264_8338_a3be00fa7dc0/preview_00439117_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/8_15/6a43d32d_8f09_4264_8338_a3be00fa7dc0/large_00439117_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-A-812",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "height": 20.0,
+      "width": 17.9,
+      "depth": 17.7
+    },
+    "photoNote": "方形香盒，仅比较宽高比例。"
+  },
+  "bm-a806": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/8_15/4107b0e0_7619_4d14_a3e0_a3be010077b5/preview_00440866_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/8_15/4107b0e0_7619_4d14_a3e0_a3be010077b5/large_00440866_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-A-806",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "diameter": 11.5,
+      "height": 5.6
+    }
+  },
+  "bm-827": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/8_15/28604590_57d0_46da_884f_a3be01072b0f/preview_00442861_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/8_15/28604590_57d0_46da_884f_a3be01072b0f/large_00442861_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-827",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "diameter": 12.7,
+      "height": 6.3
+    },
+    "photoNote": "827、828 共用馆方合影。取左碗作同组轮廓参考，图中未注明左右馆号。"
+  },
+  "bm-828": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/8_15/28604590_57d0_46da_884f_a3be01072b0f/preview_00442861_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/8_15/28604590_57d0_46da_884f_a3be01072b0f/large_00442861_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-828",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "diameter": 12.7,
+      "height": 6.3
+    },
+    "photoNote": "827、828 共用馆方合影。取右碗作同组轮廓参考，图中未注明左右馆号。"
+  },
+  "bm-a808": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/8_15/35ccee9e_a018_44cb_bb13_a3be01073588/preview_00442864_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/8_15/35ccee9e_a018_44cb_bb13_a3be01073588/large_00442864_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-A-808",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "diameter": 17.1,
+      "height": 4.4
+    }
+  },
+  "bm-b510": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/6_6/b5c07e08_8c99_4629_8b9b_a3bc00651a1d/preview_00388220_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/6_6/b5c07e08_8c99_4629_8b9b_a3bc00651a1d/large_00388220_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-B-510",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "diameter": 9.5,
+      "height": 6.4
+    },
+    "photoNote": "同类杯合影，轮廓取左杯作参考。"
+  },
+  "bm-b597": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/6_6/bb7194dd_7df0_4655_b346_a3bc0067e315/preview_00388998_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/6_6/bb7194dd_7df0_4655_b346_a3bc0067e315/large_00388998_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-B-597",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "diameter": 17.5,
+      "height": 3.7
+    }
+  },
+  "bm-7": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/9_18/88f4a867_2716_448b_b39c_a3bf013038ec/preview_00536422_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/9_18/88f4a867_2716_448b_b39c_a3bf013038ec/large_00536422_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-7",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "diameter": 12.5,
+      "height": 21.0
+    }
+  },
+  "bm-b578": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/6_6/8fd317ef_d1f4_4682_8d94_a3bc0067c1a0/preview_00388936_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/6_6/8fd317ef_d1f4_4682_8d94_a3bc0067c1a0/large_00388936_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-B-578",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "diameter": 8.7,
+      "height": 7.3
+    }
+  },
+  "bm-b524": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/6_6/9da05263_fcc0_48a1_b4ac_a3bc0066ddce/preview_00388705_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/6_6/9da05263_fcc0_48a1_b4ac_a3bc0066ddce/large_00388705_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-B-524",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "diameter": 10.0,
+      "height": 4.6
+    },
+    "photoNote": "同类碗合影，轮廓取左碗作参考。"
+  },
+  "bm-b567": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/6_6/c280ba8a_03f8_4d9b_a2f8_a3bc00679761/preview_00388918_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/6_6/c280ba8a_03f8_4d9b_a2f8_a3bc00679761/large_00388918_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-B-567",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "diameter": 17.1,
+      "height": 3.1
+    }
+  },
+  "bm-a792": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/6_6/d1a3d38b_7e28_43b2_a361_a3bc0064c3c5/preview_00388027_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/6_6/d1a3d38b_7e28_43b2_a361_a3bc0064c3c5/large_00388027_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-A-792",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "diameter": 7.5,
+      "height": 12.8
+    }
+  },
+  "bm-a798": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/8_15/a1c95e56_f25c_497b_95a6_a3be00fa550f/preview_00439103_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/8_15/a1c95e56_f25c_497b_95a6_a3be00fa550f/large_00439103_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-A-798",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "height": 13.7,
+      "width": 10.7
+    }
+  },
+  "bm-a840": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/6_6/286a8d7a_89c6_42d7_9bcb_a3bc00652a41/preview_00388176_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/6_6/286a8d7a_89c6_42d7_9bcb_a3bc00652a41/large_00388176_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-A-840",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "diameter": 50.7,
+      "height": 8.9
+    }
+  },
+  "bm-a839": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/6_6/ba25c302_ecf4_4883_8e91_a3bc006523db/preview_00388173_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/6_6/ba25c302_ecf4_4883_8e91_a3bc006523db/large_00388173_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-A-839",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "diameter": 50.7,
+      "height": 8.8
+    }
+  },
+  "bm-a833": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/8_15/59c97cdf_e18f_4476_b112_a3be00fa66fe/preview_00439109_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/8_15/59c97cdf_e18f_4476_b112_a3be00fa66fe/large_00439109_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-A-833",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "height": 13.4,
+      "width": 17.7,
+      "depth": 10.7
+    }
+  },
+  "bm-a818": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/9_16/ac5a7865_099b_4d2e_8c04_a3bf01091467/preview_00526288_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/9_16/ac5a7865_099b_4d2e_8c04_a3bf01091467/large_00526288_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-A-818",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "diameter": 10.3,
+      "height": 20.5
+    }
+  },
+  "bm-874": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/9_18/1a4f1597_24f5_4361_afe4_a3bf0130f538/preview_00536531_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/9_18/1a4f1597_24f5_4361_afe4_a3bf0130f538/large_00536531_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-874",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "diameter": 11.3,
+      "height": 5.9
+    }
+  },
+  "bm-a809": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/9_18/2a07fdbd_fd89_4d61_8c8a_a3bf0130cf1b/preview_00536524_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/9_18/2a07fdbd_fd89_4d61_8c8a_a3bf0130cf1b/large_00536524_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-A-809",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "height": 11.8,
+      "width": 17.8,
+      "depth": 11.1
+    }
+  },
+  "bm-a533": {
+    "imageSourceUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/5_22/c99589f6_82cb_4a5b_bf9a_a3bb01795f65/preview_00386863_001.jpg",
+    "fullImageUrl": "https://media.britishmuseum.org/media/Repository/Documents/2014_10/5_22/c99589f6_82cb_4a5b_bf9a_a3bb01795f65/large_00386863_001.jpg",
+    "photoPage": "https://www.britishmuseum.org/collection/object/A_PDF-A-533",
+    "creditLine": "© The Trustees of the British Museum",
+    "dimensions": {
+      "diameter": 11.4,
+      "height": 7.0
+    },
+    "photoNote": "馆图展示碗内。"
+  }
+}

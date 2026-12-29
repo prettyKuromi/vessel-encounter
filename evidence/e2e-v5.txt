@@ -1,0 +1,40 @@
+
+> vessel-encounter@ e2e D:\projects\vessel-encounter
+> playwright test "--reporter=list"
+
+[WebServer] (node:279468) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:273868) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 25 tests using 1 worker
+
+(node:287532) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  1 tests\e2e\encounter.spec.ts:87:1 › QY-01/02/04 拖出画板、边界、旋转和编辑历史 (2.7s)
+  ok  2 tests\e2e\encounter.spec.ts:132:1 › QY-03 失焦可继续编辑，Tab 和方向键可操作七点 (934ms)
+  ok  3 tests\e2e\encounter.spec.ts:155:1 › QY-05 三种釉色改变材质，排名和分数保持一致 (1.3s)
+  ok  4 tests\e2e\encounter.spec.ts:170:1 › 自由捏塑保留笔触，七点、历史、匹配和卡片共用同一轮廓 (1.6s)
+  ok  5 tests\e2e\encounter.spec.ts:228:1 › QY-06/07/08 八种模板、候选展签和叠加，修改后低分提示 (4.3s)
+  ok  6 tests\e2e\encounter.spec.ts:274:1 › 宽器预设和器身比例可撤销，匹配采用缩放后的轮廓 (1.4s)
+  ok  7 tests\e2e\encounter.spec.ts:314:1 › QY-08 同帧点击匹配和切换模板，分数与作品仍对应匹配时的快照 (812ms)
+  ok  8 tests\e2e\encounter.spec.ts:328:1 › QY-11 WebGL 上下文丢失后保留编辑，刷新可恢复 (1.3s)
+  ok  9 tests\e2e\encounter.spec.ts:366:1 › 切换地区与机构重排候选，纪念卡按授权标明图源 (3.9s)
+  ok 10 tests\e2e\encounter.spec.ts:404:1 › QY-09 导出失败可重试，下载对应当前候选的 PNG (1.1s)
+  ok 11 tests\e2e\encounter.spec.ts:423:1 › QY-11 无 WebGL 和缺图仍能塑形、溯源并导出轮廓卡 (985ms)
+  ok 12 tests\e2e\encounter.spec.ts:452:5 › 360×800 › QY-03/10 布局、手势和主操作 (1.7s)
+  ok 13 tests\e2e\encounter.spec.ts:527:7 › 360×800 › 触屏图鉴按馆方条目检索实物，列表与详情无横向溢出 (1.0s)
+  ok 14 tests\e2e\encounter.spec.ts:452:5 › 390×844 › QY-03/10 布局、手势和主操作 (1.8s)
+  ok 15 tests\e2e\encounter.spec.ts:527:7 › 390×844 › 触屏图鉴按馆方条目检索实物，列表与详情无横向溢出 (1.0s)
+  ok 16 tests\e2e\encounter.spec.ts:452:5 › 768×1024 › QY-03/10 布局、手势和主操作 (1.8s)
+  ok 17 tests\e2e\encounter.spec.ts:527:7 › 768×1024 › 触屏图鉴按馆方条目检索实物，列表与详情无横向溢出 (1.5s)
+  ok 18 tests\e2e\encounter.spec.ts:452:5 › 844×390 › QY-03/10 布局、手势和主操作 (2.6s)
+  ok 19 tests\e2e\encounter.spec.ts:527:7 › 844×390 › 触屏图鉴按馆方条目检索实物，列表与详情无横向溢出 (1.7s)
+  ok 20 tests\e2e\encounter.spec.ts:452:5 › 1440×900 › QY-03/10 布局、手势和主操作 (2.7s)
+  ok 21 tests\e2e\encounter.spec.ts:557:1 › 四馆简称只命中本馆，叠加馆别和参与方式继续筛选 (4.3s)
+  ok 22 tests\e2e\encounter.spec.ts:575:1 › 四馆实物详情核对宽高比、馆方原页、景博访谈与展览图版 (2.3s)
+  ok 23 tests\e2e\encounter.spec.ts:612:1 › 四馆本机原图优先显示，同时保留公开原图链接 (2.2s)
+  ok 24 tests\e2e\encounter.spec.ts:638:1 › 图鉴检索与逐件浏览，故事、原页和原图对应，关闭后保留作品 (1.1m)
+  ok 25 tests\e2e\encounter.spec.ts:719:3 › 手机分享 › QY-09 分享 PNG，取消后不报错、不重复下载 (1.5s)
+
+  25 passed (1.9m)
